@@ -1,5 +1,4 @@
 name: scrape-prices
-
 on:
   schedule:
     # 11:30 UTC = 04:30 PT / 07:30 ET — runs once a day after most flyers refresh.
@@ -41,11 +40,14 @@ jobs:
           POSTAL_CODE: ${{ vars.POSTAL_CODE || secrets.POSTAL_CODE }}
         run: python scraper/scrape.py
 
+      - name: Copy prices to web
+        run: cp docs/prices.json web/prices.json
+
       - name: Commit results
         run: |
           git config user.name "grocery-bot"
           git config user.email "grocery-bot@users.noreply.github.com"
-          git add docs/prices.json scraper/price_history.json
+          git add docs/prices.json web/prices.json scraper/price_history.json
           if git diff --cached --quiet; then
             echo "No price changes to commit."
           else
