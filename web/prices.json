@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T11:58:04+00:00",
+  "generated_at": "2026-12-28T12:10:47+00:00",
   "postal_code": "K0E1P0",
   "items": [
     {
@@ -17,7 +17,7 @@
       "median_price": 0.29,
       "thresholds": {
         "good": 0.29,
-        "fair": 1.18,
+        "fair": 0.73,
         "min_seen": 0.29,
         "max_seen": 6.49,
         "samples": 64
@@ -33,14 +33,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC84MTM1MDk0YTNkMjk5NGJkZWFlOWU4NGNkNzEyY2M2OS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg0TVRNMU1EazBZVE5rTWprNU5HSmtaV0ZsT1dVNE5HTmtOekV5WTJNMk9TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3MjIwN319fV19&Signature=EydPmzvJsogtKrmY0M0RoMs0sMUz1JOdGzsoXWLyXpIGiXSWOIWZ2AGgFfuG~UDJwLHRZvkB41TdlCSB~LApdq1E6mmoXcVRg2FlfOTEGKm9aWF8KsJlUw4-BicblvlK8nSILtwZXX2qlPJ3nHpgLmnKQ1O-uWbKLQtdXEQtW9HqqrCgi3Ulw613KfwDlaS8gTtLPlqlAN0fQJyq33WvOE~i3ByoSbyuesw6SFMXN5-nzKO0im0XiaiNc764ggTkApm4nggO7~p9jeG66-esPwkUQyaDTgWhKCNJebkI3UrIeKlVWZG9cIdQy3WtJzaCVILPEL7Wohj9yu9NnHdDbg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC84MTM1MDk0YTNkMjk5NGJkZWFlOWU4NGNkNzEyY2M2OS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg0TVRNMU1EazBZVE5rTWprNU5HSmtaV0ZsT1dVNE5HTmtOekV5WTJNMk9TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzA0OH19fV19&Signature=ksztgI6wgMiUNge9rm5VGkcrcDz3Hrm-Mx74gUFxsZL6hKjET2k8P3RJ3nSC25YOhNb7iMtm0IRGPbxeLQLnOIwZ4ImxWiddaHOKl2lc5X76V4X~RVxgVVb5X4WbdHaLgcLTFfpQXfM6OTLdhRIUUUji3HY-20XEEvtTY4dup3V9sN~P6PcxV6hKIOe2K~RGiFu5USIZoEHh10wJ917ebZSJBh6Rd~Q~6aL9AJQDPf14mRaxy~N1DiMPdlII2mgJpSljn0VqYj8X84d4dtYY6gf9HBmT1AUqZ6xk8MaAGTFiYkj74BdJVOjqtFqaRd45zO2cQcgtixpnFEq04V~LyQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 5.77
-        },
         {
           "date": "2026-09-29",
           "best_price": 5.77
@@ -292,6 +288,10 @@
         {
           "date": "2026-12-27",
           "best_price": 0.29
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 0.29
         }
       ],
       "notes": []
@@ -327,7 +327,7 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTI4L2RjZjY2ODk2LWY1MjEtMTFmMS1hNmI1LTllMjZkZTU3ZWM0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05USTRMMlJqWmpZMk9EazJMV1kxTWpFdE1URm1NUzFoTm1JMUxUbGxNalprWlRVM1pXTTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MjY4N319fV19&Signature=lVHENg4dYlGpvyhNULfQlnhOrpYC2qVcBVKHc5iEXbpuHK6YxRuGhn~v5ze~8LBOu6mxYdXtaa6heZVTayvN2o8QRvYq~K0XHV-FLcVLlTtiD6bZ-wzwISLo90wxPriCE~bdboHDIFDdwZ5k3aZSHuiTsuRPuZLHwT8mpYlDznAzZnxCa6hfxLCsk20DHwtHPIGZ4o7KwYq3tTb2jT3ThGpn75WHaa3fjb2IKwAfOG9HAgyjej3hzrSB9WxBTlczx-sOC19hr1Z8zKzS5KBqq-vjVCeLRa7Uj3qg~ei-gOpa8dyZiZTaFuWO1oFEa9~~TcctFx2YyLfHUIjV3PfQAw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTI4L2RjZjY2ODk2LWY1MjEtMTFmMS1hNmI1LTllMjZkZTU3ZWM0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05USTRMMlJqWmpZMk9EazJMV1kxTWpFdE1URm1NUzFoTm1JMUxUbGxNalprWlRVM1pXTTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjM2Mn19fV19&Signature=HKp42B62xczJnvCgVBQ4e-7eJu8Pch2DEf85KLsr85CX~W9d5Ubr31qkf7nh0DNofFmBM2K~wN5law6648OzfOwniZo8RePkvwnmFj2DCqvK~aZeY6oAkLFeLm0~5Gas4IELFl1C8beO68s9B-vrfCxl0lh-sqkRww~Sw0vsrjqGbGyiSZrVdS0QmSKWSsGe6vt10rqKQqARWJhXYBgvFVjJlvoNBb0Ef0Arq5Wr~wjG5Sx97C~qzsZv0o33hvpG7FTtdtU7bXfRo-Pdo~nSfCEYn127mYdxbS11tfX0fXYCZ3lcsujNC1DDoUxOw7r0qUQ30sJrZdVr5lF~CNEGAQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -360,7 +360,7 @@
           "sale_story": null,
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDQxOTAxNjMvMTc5NzU3MDIwOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5EUXhPVEF4TmpNdk1UYzVOelUzTURJd09TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg4OTMyNTh9fX1dfQ__&Signature=dp6Ey706y309HvQbm4-OI1aBuS30BRIBmsv8~FNCW8oQ3QYXVwt7maAJ8cUZvFtPfzcbkgqsxuSBrcJzjjiUn7aKuqmT59LH2Zd4r95YC-aK3ZkbiCcI~Z534ckXdKRG8QZ1bpyNQ0260xPazUvapPNA5AuaEBhQXI6a9nGSpRlFDSk3RJb3EIQtTOiFoaAbHqT1Da5VT1fmMOHKSRQvM72SRQN-BgEY93lTWNXePOVW4hPkQ-kgSogG1CU5UMOvMikiA5AlWxYdN1uHqucfE-ZzXjBcAv-t7xokmXJaJPNmbyD~fKCz5cVraocljy-acldJC6LJTCxrMbo9cqP2eg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDQxOTAxNjMvMTc5NzU3MDIwOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5EUXhPVEF4TmpNdk1UYzVOelUzTURJd09TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTkwNjI1MDh9fX1dfQ__&Signature=ZdmP-xaWgo-7gGLDWMCTEEFJt70yWOcCRApsbWm4Y7xWS8KBNFTa4rT5Tvdgl907YELX037X8fsjjBJf4LNYqKufgiKnSjI0U6bf45v1q35fEDKbByZmC87h-z~mJpT5bzRGpeId4L7m4zFCnqCtzrMSJgPg7tnOApLzTr3OPrythKuqs1Mh0ljfMNwghDUAzaWs3kZnrcv9CCU~FFeKySLnxfe7vFjbvuZTCbG2oBqjiGhXJbzGgOfyMZiD5KPO2VW07QYiAUSRNHcuUvJXdW-beWEwqsphKuG0UzMdRvKYQZExFTXYqoGHPKDSpk1dwj6TksoQ70SEZe-ccQw9dg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "No Frills",
@@ -382,14 +382,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA2NzQyLzdhNDg1MjY0LWZiMWYtMTFmMS1iMWQ3LTk2Zjk0NzRlYTFkMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBMk56UXlMemRoTkRnMU1qWTBMV1ppTVdZdE1URm1NUzFpTVdRM0xUazJaamswTnpSbFlURmtNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2MzM1Nn19fV19&Signature=JtHYr6NzSL3D50gDb0z3qLL4N2GkbsLzV4KxsHX-nOx2hT6FNm4pKRMmbeCYtTnaNs0jwu2SauyVXkQ~4-45GoEeONVRLp60d31qwUw6puq3CWWUC8oVS8XFW9adhi9kk5q3AwCcBOlXXYKWlB88pXXYtH~5i9vNBthp4x6L3vty3tHAWrXlFw4NDd5tp2AarD2lAZi3g2~-Uq~u2NgDwn8gP-u--6d9pfKjtOLTotOS7myBIOdmuC0gjjL7NH4S8-dRRStsiA81YiW02lbTJcS0Sv9Y2jRYY~Gr0Vwd4ToYNmU7f~I07MDuHcHpaS9Mk6Hxgj6VmoaykVH3MIlwBQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444241118/1797646267/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.28
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.28
@@ -733,6 +729,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.98
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.98
         }
       ],
       "notes": []
@@ -783,10 +783,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.28
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.28
@@ -1130,6 +1126,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.99
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.99
         }
       ],
       "notes": []
@@ -1152,15 +1152,11 @@
         "fair": 2.0,
         "min_seen": 1.92,
         "max_seen": 5.0,
-        "samples": 86
+        "samples": 85
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.92
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.92
@@ -1535,14 +1531,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85Njk2NTFjYWY3MDA3MGNhYWM1Zjk2NGE3YTkwOTIwMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TmprMk5URmpZV1kzTURBM01HTmhZV00xWmprMk5HRTNZVGt3T1RJd01TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQzMH19fV19&Signature=peNt9vW6VsyWnudHIY3L8QL7GR2qEun078hTb89dMIUoleqEXxng1V2AwNnaTEpsT9gP71SQMNv78lSa-Z858cfEiLW~5r06B6tf0jj0EXvfPwZ6Tvt2TDYcTv1o-ph24wNNPmJ3845Mn5IyYKJxZy9to5HIWaS8j9~htthCEabEACUX0v7u-EXHGH0iv4CFtgk40qcFjf5ssS5CHRoW~LnBWslnMKpkNd94GnpuSrYElvzIbR0wYdo2cc4g23UU4lkNdaGiFmNlHwikyd8q9rQ9~FSOHeayCAHHoH-VEGWz8r8buF730iXIRqV83YdOlfNyLhJV22oxmNlN1IcCAA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85Njk2NTFjYWY3MDA3MGNhYWM1Zjk2NGE3YTkwOTIwMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TmprMk5URmpZV1kzTURBM01HTmhZV00xWmprMk5HRTNZVGt3T1RJd01TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDU5NH19fV19&Signature=gf09gGqm8NXa6xMKRjzGcGlxsssHeZSbGB712NKgP6VSb4~~nveUnH6j3eo87PmVIawCvCtVZBO6FepRtK3dEfLIyggWKiHWoGwYPQH4XVRhR3PiCm3A-ffwZw-hzAvEnoIRigAZhy~Y4PZKiLrc~aFlZgvoJDLKU8Kqz7pASU~Z1DVNPEhYbJwVES5sLdgxNW7f3QVwZoVtJF-jViI8vkedcQNSx7zk-Y~EtCG8-FybOYaofWcFHAlbFN-vnjHDMdHh4aaCI9Z23PfkQh2u2SvIWXBmxbgzipKxQ7ACafLqZ~ruHaXYeFFDzsjnPLDa-1vA7kwg9v1zdnTcedJjAg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.47
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.47
@@ -1886,6 +1878,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.47
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.47
         }
       ],
       "notes": []
@@ -1921,7 +1917,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444370097/1797894037/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEzMTEwL2Q5Y2EzYWU4LWZkODgtMTFmMS04ZWY5LTFhZTgyZDI0N2NiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFek1URXdMMlE1WTJFellXVTRMV1prT0RndE1URm1NUzA0WldZNUxURmhaVGd5WkRJME4yTmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjMxN319fV19&Signature=GEVWW1GbpgmprLJ0NPhRz7uOHaowsYjLp1irFmuziCGCDpEyKuHqEOJOcEgabstaOs4yA28boTdNN4lT9XEMbPJsU5PZv1vxU0H~xlgWaygwM4Zx~w4fzkAa6oGbFcnLE-7DxxswXIT0yKG5z3tzKEp3XoE2jh0lzoRYR-WK1YqOrC5h3PJ-ibZ3RzV13ZgZt~OLtWnoTDP7ioTExkYYXiPPP7RQf9MwOa0GFU5n4CQ4gUxYGfyrUqKHZz91LnWp0XgfWRkBMd3DFoKrQhnD9hW9amu9saLiUKKJG4FHJBKvnIfUD4SlePAvjia5sP~xXytDCqgE1bMROBglQW9~bA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -1936,10 +1932,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 4.24
-        },
         {
           "date": "2026-09-29",
           "best_price": 4.24
@@ -2259,6 +2251,10 @@
         {
           "date": "2026-12-27",
           "best_price": 3.99
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 3.99
         }
       ],
       "notes": []
@@ -2277,7 +2273,7 @@
       "best_unit_price": 1.44,
       "median_price": 2.99,
       "thresholds": {
-        "good": 1.28,
+        "good": 1.29,
         "fair": 1.49,
         "min_seen": 0.94,
         "max_seen": 2.74,
@@ -2316,7 +2312,7 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0NTQwL2MzMTI4YmI0LWZhZTItMTFmMS05NTRhLTZlYzA0Y2NkMThhZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME5UUXdMMk16TVRJNFltSTBMV1poWlRJdE1URm1NUzA1TlRSaExUWmxZekEwWTJOa01UaGhaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Mjc4OX19fV19&Signature=LaeHWC-zY8BWe3ulKsEeVYXJXXnfm9q3AHyMBcgLwr1ANtgTtfgVgNe7jVRtAWrUibwFAwOhAXJ9uR0EcvKj00YJlF3XtCDkE4KLXsBFuL0XI1KQAZD8-qVmVDfy385Izl71AkIXm4rjn4Zq9zV~9jqR0CILamX1l-n~lensDYA8zXOMDPVD79m~0CR5M1aMFyrR4Y6OdJ8vlyKh0f2Rlgut3qbq8yDF8jIBS5aSbisonens52nDx0XrO5O1osL9lP26BOtx3DCNjKr5kIHaEPqlJauHCcgApL3fhzCMe7Kr4oFZagAjPDTlPCzh0G1L4vlA11OtdhxnApZ8blrpuw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444211139/1797641076/extra_large.jpg"
         },
         {
           "merchant": "Real Canadian Superstore",
@@ -2327,14 +2323,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444241125/1797646273/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA2NzQyLzc4ZWZlNTllLWZiMWYtMTFmMS1iMWQ3LTk2Zjk0NzRlYTFkMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBMk56UXlMemM0WldabE5UbGxMV1ppTVdZdE1URm1NUzFpTVdRM0xUazJaamswTnpSbFlURmtNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzMxOH19fV19&Signature=DWHu1CPCtw5k8M1ChOdt8ANriW-UlQOpr8cwkRlwfXjAzr8qw1vgYODyl8Yv29D0ueCOBK79JCpUc2hJ4sDFepN7Pt-4BZKP3gyLjShmEK7B1z-DewwmBWHq~HCuht4bcgRQ3A~WzfaXIsodPIKulC374XM5ttYBEfQaExwIbwMDIMZHVJ-meCsPHiGCwGiuUnbUhdljg391Qx2QKU9JBo7qRGIYQIw2N1iR1wvdo3OPRwSCqi1uiz0eaKOA1GsXmoMiHmaYsfU8dkYQTuTT9N2K4zRwGcAraAJ5KIbqN11R3rvZq-CSw2fogznMh15d7mjMvTTffXj7bWO0IO~MyQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.28
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.28
@@ -2678,6 +2670,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.44
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.44
         }
       ],
       "notes": []
@@ -2696,8 +2692,8 @@
       "best_unit_price": 1.5,
       "median_price": 2.99,
       "thresholds": {
-        "good": 1.98,
-        "fair": 1.99,
+        "good": 1.97,
+        "fair": 1.98,
         "min_seen": 1.5,
         "max_seen": 2.99,
         "samples": 87
@@ -2724,7 +2720,7 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA0NTQwL2M0YWY2MDVhLWZhZTItMTFmMS05NTRhLTZlYzA0Y2NkMThhZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBME5UUXdMMk0wWVdZMk1EVmhMV1poWlRJdE1URm1NUzA1TlRSaExUWmxZekEwWTJOa01UaGhaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkwNjM2OH19fV19&Signature=cPjBq6To7Hn0iRL2JuzoSJTaf-kfGTftHfgHaTMEcfWYwCa-K6aw~NXTIWSNTi~LFyULkL2FMTcdoCm22EwafvevFU7d~Mv3T5RNhZj-9wtJX6PJ-l1sAbtjZc1CrXyTYsJwlgw3gT2Vwmj~spQwiQ7tbT5AYxbo6HVIvxnRJdcUg0St8~n5UCMx4XZD4-W59f5C1xkSeWUjXC5~JZpgtqDxgpJlfdmlocTzbKaP~rl41vXAQ1kJ2lcM1YXwYhRCWCqdWJRcfiKb38NonFRT5fgmsVyDDME65rst4TSUTGp0~zdC8ZjmjDmhXgFRCmRE5WcNap05dCCsZyQiMBMAxw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444211140/1797641077/extra_large.jpg"
         },
         {
           "merchant": "Metro",
@@ -2746,7 +2742,7 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQwL2U2MjcxZTg4LWY1MjEtMTFmMS1iMDQwLThhNjRhNzBmNzI3YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXdMMlUyTWpjeFpUZzRMV1kxTWpFdE1URm1NUzFpTURRd0xUaGhOalJoTnpCbU56STNZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Mjg2Mn19fV19&Signature=Y1bn3TkdIpirK1rrZfQbyGgyY7X~vmH4SVYX4eyfKxBeYW8JfsxuXKEGT1apgB04vGnIQitEWQuDelYneNFCZPetmh-mTGilVw4U-yR9JN~N7y0cjSUCo8knThgvMWviemFPKxuJYuk8ryfrLKwClqCajmuGBs0S-IUxRqk3t-FLsQNKSbN-apB6o-NKr~J-g~AVYB0Ms5m8PGfDwqiNfejAywA43b-kXcAy0~1YvT50xIBHCM0dDO80IWofSKmpM3xLVsYXB2Jo6P8UKzxSUelZEb8EKSt5o2NMdeftgAaJLpxyFiG7GtXO5YFo5SMo3yN8wh1PFI16gtx~luza6A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQwL2U2MjcxZTg4LWY1MjEtMTFmMS1iMDQwLThhNjRhNzBmNzI3YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXdMMlUyTWpjeFpUZzRMV1kxTWpFdE1URm1NUzFpTURRd0xUaGhOalJoTnpCbU56STNZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjMyOX19fV19&Signature=QWnx0AKF4Vnk8JXnm~QuQbdOwBojBrJy2roix-i0xlMq6NzjK-p6UmkO19SHXOmnbHp5lM-gbV~ULqbSFjyDOK~rsjD5UjUEP-MKXhx27QSRf67KkDYROW~bJHznFWgFX9HT~WrxwXZUxFEwBu-kN9Hzbw9Hzh90xUq6zz3AEWCtxGZH7jWNXr-vR5kAFraJzSWDuwx-Vt4vvt237tgjaWmu2WcVGzEmZleX1WOt3patxIom5ANaONcoNPEf2oZrBSqPvUw8vNazZp-fX~XRbpoGXpSgTrroJDc8uFds-Ty44XMTp90jB3aHIOD-mp6ZQP8sRK6iSzULmaHJKlE7XQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Food Basics",
@@ -2757,14 +2753,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEzMTEwL2UyNzc4ZmE2LWZkODgtMTFmMS04ZWY5LTFhZTgyZDI0N2NiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFek1URXdMMlV5TnpjNFptRTJMV1prT0RndE1URm1NUzA0WldZNUxURmhaVGd5WkRJME4yTmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkwNjEyM319fV19&Signature=IBabKJ8UgEX~a9p-F5ZZMUctzAdNJekJmzKXUOiTiGGq8Qe9N9nhGbq1bLSPdk9y7YDQzwD1znXREU1i91td7KyPSq7Ubs1ZF7TjTknzjl4PfrohIqRiuWHXNJxCfYEBHzY3mY6CTrwiPXAoYoyM~2h37TiPmfFB9ighLVis6xqXYMw-XFEQl9RA1c52Twjsov1o2~v052PEvwgSv4TwzWJ-Y4j5HCtkOQ-0tlD7tkoRhNOcSgzU9x3aSjH6TyAe8RZlqwewMaibC~poptVG-YS9UP3vidr-UQKO8EilPRvOaLgObidMbEbIvcgrueHKa~vMajsWbKRq1PtJccoskQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444370063/1797894034/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.99
@@ -3108,6 +3100,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.5
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.5
         }
       ],
       "notes": []
@@ -3123,8 +3119,8 @@
       "best_unit_price": null,
       "median_price": 4.99,
       "thresholds": {
-        "good": 3.49,
-        "fair": 3.98,
+        "good": 3.12,
+        "fair": 3.97,
         "min_seen": 1.99,
         "max_seen": 6.98,
         "samples": 86
@@ -3140,7 +3136,7 @@
           "sale_story": null,
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzAyLzY2MDAwMjUwLWZhOGItMTFmMS1iMDllLTA2OTg5OWIwMTZiZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16QXlMelkyTURBd01qVXdMV1poT0dJdE1URm1NUzFpTURsbExUQTJPVGc1T1dJd01UWmlaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Mjc2M319fV19&Signature=FcE6nv7hqSAGRrP~oSRpfKeK60OXWPNhga9BsdBul-CoYEUaSj9r64ZIaEGgng5WGLlXnxqTRBUZhCsWWb8nP4D5OawQcer-K8wQv3Ufw1uKzeD6xBDkgegT2~qqtg4Ezo9xp-JaOdARcmQXtOZzV7mZplo9NIoY0YQtw-Na4QxWJQtUbU3hAK-oVvZvqY9bP42zLlTHOfpPcPpwO2OedEQjxy06K8JBbewpWA3aEqjZFHshwWuTZcikHVGyPVf1wgQq0ceYU4f982Pis7CYAFyNq50tZuQgHafybjvzk7Tp7rxAS44hj0Q-4cgHFh80KIJbvwqbxbcbTI-NYAE8ig__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzAyLzY2MDAwMjUwLWZhOGItMTFmMS1iMDllLTA2OTg5OWIwMTZiZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16QXlMelkyTURBd01qVXdMV1poT0dJdE1URm1NUzFpTURsbExUQTJPVGc1T1dJd01UWmlaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjMzN319fV19&Signature=MQyQ-ZUJZepRSsqRaybvzT6X3Ua9gaZ8KVsfP6fY1nj56Mm2Kmwh3X3Y84N6tWrg7eU~3OsvMZ9-NrMVJ4aP401kVEanelvU25Dtuy0Q4JY8zAoeQwlnkR7QFscjNKjL-C3CLutY4PnkSezILf1LVcNa35xgk4NOCbw-xGjAPysj~Ncs7zp88f9fNrzZiyEXIcvmuGshecvjPsGmFs1UxTwbRGmphs7QfOK37eHR7zLzsqozKvrR-GSYJvznMvHPslvpyVKn62dlbPiRsxYzC1FX2tBQbc101UXGMElYQcBoDRrKdHkk4jdu1I5FOgiV6zXtZ0HYR6ANhoG2qcUNkg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "No Frills",
@@ -3162,7 +3158,7 @@
           "sale_story": "THIS WEEK ONLY",
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444370214/1797894048/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDQzNzAyMTcvMTc5Nzg5NDA0OS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5EUXpOekF5TVRjdk1UYzVOemc1TkRBME9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTkwNjI1OTR9fX1dfQ__&Signature=WfBhN7AMOVtbVXws8e7~6iOa0XMGZm0s4OYYsHbv3y4aEVRhsTqsb~-y5qMCBXvwrd3ENbdtxjbh5nP0K2SdVymiTHG00bGzV~K5O0BCgGGEHKd8EmXB8jhk0dF8afB1TGdnp~dcbSMs-vAvwN8-Q9kkZowD9DKS9~rqkrTaj4LsqQNpBJuMxM3F7MN4TQtTAulOMbZgjcez52EL5IyMjJsdXICt02NkfamF2BhFI4fyfO1q6EcTaamJxxu5qHsI3qCdCX~hbGAW1ZjNqMd4L5kgbdlMyqeGp4oUDMr-EHMmKcwOB5mMjSiJhrB1tulF96hUBixnW7y3JUeKsNMNqQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -3188,10 +3184,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.99
@@ -3531,6 +3523,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.88
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.88
         }
       ],
       "notes": []
@@ -3570,10 +3566,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.0
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.0
@@ -3889,6 +3881,10 @@
         {
           "date": "2026-12-27",
           "best_price": 6.49
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 6.49
         }
       ],
       "notes": []
@@ -3905,7 +3901,7 @@
       "median_price": 4.5,
       "thresholds": {
         "good": 1.47,
-        "fair": 3.49,
+        "fair": 2.99,
         "min_seen": 0.97,
         "max_seen": 3.99,
         "samples": 81
@@ -3936,10 +3932,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.99
@@ -4258,6 +4250,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 1.79
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 1.79
         }
       ],
@@ -4630,7 +4626,7 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQwL2U3MTJlZjNlLWY1MjEtMTFmMS1iMDQwLThhNjRhNzBmNzI3YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXdMMlUzTVRKbFpqTmxMV1kxTWpFdE1URm1NUzFpTURRd0xUaGhOalJoTnpCbU56STNZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5OTQ2NX19fV19&Signature=PFud~ZoVZe~O6UQn5aWMSd4xr1sjxk-TuJZb0cRpe4zid7gmasffV65wuDgNXrSbBDpv8qxe-iov~1IY9XbfRxGi7rWFQJAzhquGjM0wSlc7ncPI3KcGyEbWucs9CyfWkN-ywBeuFuL8LOeZ21Sg1B5mpA7UVEXc4v1w4NBOXoLA8ZtCjbpYL647qFazKMs5xNrZige6AhCI4YzsQipEd6NCRiYBunNGE8y14MZWJvkbucusPIZF5PcTRoeHqdNobPtCCS2bQBZwwkCb78We902o0hDebAXJXS2HmmmapX3P9X8tLM0PsqkYsKT586RrS2ZfZn8V2AwhjTnFgf2SBQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQwL2U3MTJlZjNlLWY1MjEtMTFmMS1iMDQwLThhNjRhNzBmNzI3YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXdMMlUzTVRKbFpqTmxMV1kxTWpFdE1URm1NUzFpTURRd0xUaGhOalJoTnpCbU56STNZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjMzMX19fV19&Signature=BA40OAPD1SXppPGivdZUEwrB9clgjC972T34fSXSlP1q2jlMUFUKgw8l2cnpyQ9yjxTuZ37wKu1qY0Bv40ICSTez3EF3PRR0vdYIDoG7SWzxWDQ4H7O6VAl-Lu8inDgDSKqsghlEFp31GsFQmUqZ1aiCUc-LujeXiuDz1QXbs5VWEPKwAEWu9mOT9GbVdTUp1s97pBI9CfnZGqvLpBl3eNZO7MHHkun1kfXN9GdMIXn~zsqIvYUbhuJYGZCL-JJFG7UOLMHOKzRYuKgEqs5~PJKAPTmnsRpdaLgPqg0bEY~6QkHwU5ooJXEutjTYkW43EEZxLYp4qUivI-XO1js-eg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Food Basics",
@@ -4641,14 +4637,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444370150/1797894042/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEzMTEwL2UwOTFiNDVhLWZkODgtMTFmMS04ZWY5LTFhZTgyZDI0N2NiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFek1URXdMMlV3T1RGaU5EVmhMV1prT0RndE1URm1NUzA0WldZNUxURmhaVGd5WkRJME4yTmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzA4NX19fV19&Signature=DB3oOzuxRP-jpV~8xbWGrkU2maKAfK3Scb2-z4cJgV4IckQYVozUL0ELFAx6YmSviFA~vCyBQP-rT0StH3THEka1ovlPthy1DWvR-eURPvZd9qcqE5h9FkogbePwDwB~hfkfS2WVZ29Fa4C6qKvbE7sZ1w0ZU27wG7F69xvylt2kCo9xCAULvSlhmRWX~tSZ4lnU1kSShydxkiCJ3AaBuXGzLLDaUklN1KfJps9fhaof3JSeCsxV50OnVXvqzz9j8j3RhiRW1xJoxHr7BAFDYGCGvUOwxti771AgNDfQABz07qi3APHSDd-9FPRMEEtme1wdSLqbbLAgqMCZC1Jp8w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.0
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.0
@@ -4992,6 +4984,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.49
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.49
         }
       ],
       "notes": []
@@ -5024,14 +5020,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA2NzUwLzdkNDMwNWY0LWZiMWYtMTFmMS1hMTQ2LWE2ZGY3MjlhOGRlZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBMk56VXdMemRrTkRNd05XWTBMV1ppTVdZdE1URm1NUzFoTVRRMkxXRTJaR1kzTWpsaE9HUmxaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NTMxOX19fV19&Signature=kFC82qBlOUxJQbG-WMo00RqnPKjKZ7xqBWjiW7O25aGuAkyvgh0z-~Uu0jQArGAytR7pKa4T6h79650~f1Okd8DH-SbLV9Xfzv2-w90YB9STosv-CAY3VIkLaj-7W9Z067pTSRSToRkl01RT8w2J9GWzNLasMcslW-MKv6cF~-ArpXHuudko5MMVEYr~Av66vIDsfjTDQhxwT1BT8up5enq0-4AtPu9yXV3qiuz3KYJW1RqOUbNiNXMf9BvfWaBCnOarxBTeIZQiKbj2eWxHudG~pd5dI7QIzMUXIFzHiCfLbdxrMaM7eVNp7wJL~qM8uJ5CUbmlU5q8rGxHzuiapg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444241242/1797646271/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.49
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.49
@@ -5343,6 +5335,10 @@
         {
           "date": "2026-12-27",
           "best_price": 5.0
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 5.0
         }
       ],
       "notes": []
@@ -5401,10 +5397,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 0.86
-        },
         {
           "date": "2026-09-29",
           "best_price": 0.86
@@ -5748,6 +5740,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.88
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.88
         }
       ],
       "notes": []
@@ -5798,10 +5794,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 8.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 8.99
@@ -6093,6 +6085,10 @@
         {
           "date": "2026-12-27",
           "best_price": 10.49
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 10.49
         }
       ],
       "notes": []
@@ -6128,14 +6124,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85NTdkOTY5MWI1NWRhYWU1NDkzOGYzZDBmNDE5ZDhkOS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TlRka09UWTVNV0kxTldSaFlXVTFORGt6T0dZelpEQm1OREU1WkRoa09TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NjQwM319fV19&Signature=Au5G5lPbpSp9sJGHFy90K3IfCgQ4tZF5-OkOQpwGTKN3xE0BA2lBNvidFZ63mwvcBEa2edvFt9A0BajiBx7Z5k7BL3sdXbL4rALbVWq9bV~0tSGmDzq91lm~MB8NFWVHR6pIZVCvEWYFllWua5R7ryraa6bTKHntmHlh9JFMkdZPQmHTpg74Q2sJw~c6IIwpP~NYvllw3kunbCOVova6M3jb0gncFA7JgYT2Ze~PFpljL~ZB-bp5mfIy7tMevdcW3wYVWTbJjlyZbaXbG0C8Skl1bnwHpqbCjQszVJGAA85~LcpO4VJH3LZSWyGvfVXChUla1CoFuk~lR3rDPtSJJg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85NTdkOTY5MWI1NWRhYWU1NDkzOGYzZDBmNDE5ZDhkOS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TlRka09UWTVNV0kxTldSaFlXVTFORGt6T0dZelpEQm1OREU1WkRoa09TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzAyNX19fV19&Signature=qhUTrs3IhfdTj9D2xXPp3rpBycx49a0zXEXsKn9RGZzp7xKjflNNUzXozULzuADgzxrvEaghigQAuW8e1U~Y3g152bFF3V5ANijviu9ipJ0K4fE4XlH1ZumMDpJMw3kk-NeAM2CoZN4R8oulABefkcTKpZ8cWPOfugAoapmX33T3iOEMvI4zmrWZyW8l1HStdJLTg442HpeYMqBKWpg1wAaYMRTTonY6C4R1DCz4oYOySxomh54Y-P4ItAl17472TwG8Z6Ew~kMV2LvhAH8gHUWY4c34NlgCPdaGwjgMsRrBAJvZrX1JQlC98tIuzg4We-zOXuTugODFRglTS5pgLQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.99
@@ -6479,6 +6471,10 @@
         {
           "date": "2026-12-27",
           "best_price": 7.33
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 7.33
         }
       ],
       "notes": []
@@ -6501,15 +6497,11 @@
         "fair": 3.49,
         "min_seen": 1.77,
         "max_seen": 6.99,
-        "samples": 80
+        "samples": 79
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.99
@@ -6865,10 +6857,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-28",
-          "best_price": 5.99
-        },
-        {
           "date": "2026-09-29",
           "best_price": 5.99
         },
@@ -7211,6 +7199,10 @@
         {
           "date": "2026-12-27",
           "best_price": 8.88
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 8.88
         }
       ],
       "notes": []
@@ -7233,15 +7225,11 @@
         "fair": 8.99,
         "min_seen": 6.99,
         "max_seen": 10.99,
-        "samples": 78
+        "samples": 77
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 7.48
-        },
         {
           "date": "2026-09-29",
           "best_price": 7.48
@@ -7584,14 +7572,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81YzFhOTE2ZGRiYmE2YzQzNDhmMjNiODk3ZTRiYWUwZS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxWXpGaE9URTJaR1JpWW1FMll6UXpORGhtTWpOaU9EazNaVFJpWVdVd1pTOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NTQwNn19fV19&Signature=RoFRt~Dqfu85JXJsTkkBvT04a~HfxFcIiNQ9KLeHmgLvk4hOjrPlgfPgpO-4o9geupjo41dyEGsP-pGMF5oTsGqYnpM6BWGyZ9ivrvSC7wsf0uR11kxnZcp4IDAeovlT-VT1LbOI~K2uzOluIfGXisZvHA--45bWkwpyDTY2NE1GftP23O0TgcfP2~pjBwuXPO~R6NdW0aS7un5imnjYbaW2sond9CIdQrH9NSbndXxpvLEBeV-FGDIqMl4q4rPySPyaquUWSMtY5vkbknMveJOd3PdmwvC-IApqq8eXPHK-5oYt3ZlGzIhldN4gbhX5tvhcLRlJpbs68YLS4s229Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81YzFhOTE2ZGRiYmE2YzQzNDhmMjNiODk3ZTRiYWUwZS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxWXpGaE9URTJaR1JpWW1FMll6UXpORGhtTWpOaU9EazNaVFJpWVdVd1pTOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDYwOH19fV19&Signature=aEI8pbdmaalY0dFcdHaoxQ~kEg4zPZh-znXuVWRfmrF87vFVznmoqUWVxY7CsZrbEHtPloAO3BtDSo6lmPCNCDIoZCM8wx3KHqXwBBaG-JXCGDH8YlOvmAS1kZIGCU8jzWaxPd-pcD1xPrASi-lrM8r63jwzqV3RBAwfqCgwEUaDOwEb~zkgRL4w5eH4yxD2XfyASQ-z~YPLEPdKxagqqXPMOQ3oGwbpilm8MrvDHPXbSpEtNTW365mISVIveLTXu2NBwjKFPH543umDOdu3LKjQvR1goB0-MHzotmCad5W12-BWF1NOgZw6cPsMK8Um-mzgNV~QHzw9S3uPTj7sKA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 9.0
-        },
         {
           "date": "2026-09-29",
           "best_price": 9.0
@@ -7887,6 +7871,10 @@
         {
           "date": "2026-12-27",
           "best_price": 8.28
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 8.28
         }
       ],
       "notes": []
@@ -7909,15 +7897,11 @@
         "fair": 3.62,
         "min_seen": 2.5,
         "max_seen": 6.99,
-        "samples": 86
+        "samples": 85
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.99
@@ -8279,15 +8263,11 @@
         "fair": 5.99,
         "min_seen": 3.99,
         "max_seen": 9.96,
-        "samples": 82
+        "samples": 81
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 9.77
-        },
         {
           "date": "2026-09-29",
           "best_price": 9.77
@@ -8633,15 +8613,11 @@
         "fair": 3.29,
         "min_seen": 1.97,
         "max_seen": 12.0,
-        "samples": 86
+        "samples": 85
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.0
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.0
@@ -9016,14 +8992,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85NDgwNTA3ZTRiMzE3OWFiYmNhZjNjZDk1YTA5NDlkNy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TkRnd05UQTNaVFJpTXpFM09XRmlZbU5oWmpOalpEazFZVEE1TkRsa055OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NjE1Mn19fV19&Signature=kVptftBW4xAoJIPT1~zvcmkSysdINWBkYiFafqtB-iFdUJuxLpkmglg-4j3acMruYTplfoKZQwjHk2S68BWMht1q-LFKeY6KaRECH9-oUr3f828-HcLGzuoHWYcKb0gQ8TyEfNwHSEhiT3zNZOD04t0~pPE7tWIT65el40KtGfNeogu-wB0xfzLGl-Mq9tF21vaZhtZAgiosffy-AFOMp1yGXjsqeSnEssn8SNqiSPVBYBXKknXPElgPnqCwPPbdQZi7yALRLvv~n5~AYgPZnqoidxQyLTabahcASEdRPvl-4OklOfOmRiQR3E2JP-PYEkTujNA2AZb4DZPiRUNtHg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85NDgwNTA3ZTRiMzE3OWFiYmNhZjNjZDk1YTA5NDlkNy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1TkRnd05UQTNaVFJpTXpFM09XRmlZbU5oWmpOalpEazFZVEE1TkRsa055OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzAzMX19fV19&Signature=olmdDneeE1s9fgfGAm5vQSqbElzAFqkyppHZHiZu7afgiXXhOx7jT7MuazesVECbxFlLp~qY5IrE-QtYFgEAA96Xhf7dlNTbEOOrdWk184dGZrruASvvSCxjuWs7A5yEPSA3l99CJYi~yCrmGxE3Yh~cOqjyvFEKMC1gOGvsqQbXbLb3qDuvFu5Thl6V5K6X1beLEyj0rMntMMf3XOtO7rivcMiM0hTNbWKtDEGICG7gCVai4wquFMbOJnfSSxYoNfPqyozBZL~xrnw8FMDnoF21IU~w2rZInN8GnkBDTvr5MFXNyWcolCirAHFBtK8ce-cFa3clIQkRK~kfUc~hOw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 7.08
-        },
         {
           "date": "2026-09-29",
           "best_price": 7.08
@@ -9339,6 +9311,10 @@
         {
           "date": "2026-12-27",
           "best_price": 6.44
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 6.44
         }
       ],
       "notes": []
@@ -9374,14 +9350,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9lNDJjYWEyNDZlMjgxZjNmNzZhMDQ4MjZhNTg5MzljMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlsTkRKallXRXlORFpsTWpneFpqTm1OelpoTURRNE1qWmhOVGc1TXpsak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NjE1Mn19fV19&Signature=UZOFI4fqnWb6kdEz4Optl4CRCeeg6KV0oOzHQaf-TbMJzoH24cuXoOUOBnzrlgpo1h6bn-oCdvpBsu1vugej4NpERt78sENAPHxnDr8fdlc3SICI1mvydspdRx6stGTdDxG2-S1JYVW8vsetn3Sq0fY6vCDnHNzoE-vAFYgejbinGyf82XD9IiopzRsatfHnNSBTCHR7FZgULsF-IkGa12bX~SBJT8uDA89nTvKNH31V-hUt-z-OCQ6MKBn6FfvJRkI8Wsfvc9hoo7AV0hvEtEr9e-qiXvC-~ZP3PUgWpQr6-2NiZZHd3-MyUMT1sNVnJ~lVhcdUTUrRf3cE~or17g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9lNDJjYWEyNDZlMjgxZjNmNzZhMDQ4MjZhNTg5MzljMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlsTkRKallXRXlORFpsTWpneFpqTm1OelpoTURRNE1qWmhOVGc1TXpsak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjkyMX19fV19&Signature=QlEb~pcsP8yvR6dTe0PDBb~ZymvIPA4ziQpNBn9Lr4lpCPl1ZWtZqjtCe9EH~NJBWXeq0lWHTKRKpoIvoHyI1uMrdZG7J0Yf3L~nrW1ZM7al~AADmDQs0GSsq4HwnrB2-8EtytuWIDziShKLDbl8GzV5hvdVll6w5zDG1H4oV8~88MFOX2GQLpGsz~3iVPiAy-EuuUkUi3mdiObae7PorLtZG2IQNJXbXsmx-0-i0LKRSZYUjGxWf5BkG0QwfUQWIeCPlBmX~hzKP~y6l5bD4ddth-BOBKwSOZMb1QPX0GIAZ~QDVbw7UhkGSfqBTxK27wrtv3pCsCK8mCYnRY~D4w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 6.44
-        },
         {
           "date": "2026-09-29",
           "best_price": 6.44
@@ -9725,6 +9697,10 @@
         {
           "date": "2026-12-27",
           "best_price": 6.44
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 6.44
         }
       ],
       "notes": []
@@ -9747,15 +9723,11 @@
         "fair": 4.16,
         "min_seen": 2.97,
         "max_seen": 6.99,
-        "samples": 86
+        "samples": 85
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.97
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.97
@@ -10114,7 +10086,7 @@
       "median_price": 7.0,
       "thresholds": {
         "good": 4.97,
-        "fair": 5.28,
+        "fair": 5.12,
         "min_seen": 4.48,
         "max_seen": 6.99,
         "samples": 78
@@ -10130,7 +10102,7 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTY3L2Y3ODdlMzg4LWY1MjEtMTFmMS1iNTNiLTZhNmQ5OGRiNDJjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UWTNMMlkzT0RkbE16ZzRMV1kxTWpFdE1URm1NUzFpTlROaUxUWmhObVE1T0dSaU5ESmpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5NTAyM319fV19&Signature=PQrAW2KhOFyTa-ACdlcwP3mO7J2p7nI~05ElL3m71VEnNMR6KItFwM4wL5oeyX5eisRZECy0FmGqzt5Hx8M~JQzKzyvSa2ilrTOgN3NOqbRcmeEmTK39mMhDHlXpdr1ULIsf~G2reJbhMFG2oXTaociG~Dt7dq896NsUYA0wymDrebmjq8-rUs9lsAx9T8Ficj3u9cN9X0jj4-VUlF~DjbNYpBS6yoCG6zb4G3QBDFG2rhfji0F64B597oSqEmnaKS6w7-rBtWKxLmYe9PJPC3D2etW7JWRf0CZnisy0qcBE32mifcigTmmrPRY-4Xh5buseWG6IAvjWkJHMUtGChw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTY3L2Y3ODdlMzg4LWY1MjEtMTFmMS1iNTNiLTZhNmQ5OGRiNDJjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UWTNMMlkzT0RkbE16ZzRMV1kxTWpFdE1URm1NUzFpTlROaUxUWmhObVE1T0dSaU5ESmpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjM5MH19fV19&Signature=QngIs9YOZy1YqKu-aovoCsLh3VCN70KSnieXokDKuKENdHeIFqpNlNr4~AaubWqBo7xzbEBYju5r1~JwycUZXNVQ662TniscY~~58INYIC2~6YAhnPIDGWaUhfsNnOHNsECcV9fpm6T-ebjlWef669IGR9wZJH06b7IXGUBRmvQfivWoPGBfSmwQ2piiFlCj1q5SxzpGisBkjEwOrUYdORz8tn4pfOu~8ig8Mnm-l-FO2hAivRdQtBrHwdYRsLjE10TLbsEM-T81rGzqEA1XeSkLhH9ANQBs2OVR1RY6xohfvsFS9EZA7ytbQexE8k5fJVSiqoRlI0jvX-60k9TOrQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Your Independent Grocer",
@@ -10145,10 +10117,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 6.28
-        },
         {
           "date": "2026-09-29",
           "best_price": 6.28
@@ -10456,6 +10424,10 @@
         {
           "date": "2026-12-27",
           "best_price": 4.97
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 4.97
         }
       ],
       "notes": []
@@ -10516,7 +10488,7 @@
         "fair": 6.68,
         "min_seen": 5.98,
         "max_seen": 6.68,
-        "samples": 85
+        "samples": 86
       },
       "user_good_price": null,
       "offers": [
@@ -10529,7 +10501,7 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9kOWJkYjg1ODhmMTYyZTcyNzIwYzQyMTk4NjE4ZDBjMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlrT1dKa1lqZzFPRGhtTVRZeVpUY3lOekl3WXpReU1UazROakU0WkRCak15OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2NzgxNn19fV19&Signature=rsOTpebi~CaSGgfp8HdtcMFnbUUiQbW52qDUK31KK8a0XSCTjrCtv1zLSWq2lxAkpH24ePdZ841pWe-9Zw5v-WdT-EztG2JJNnqjjEfFNZB3Hr5psGLNKSwMwAc6feQNCcTWxXzEjS2HMqgLEr6w-IhHBYGeJyuQghC0pKMgcF-unO87vU0Sbc66UwW--ItEwTmXbUWHEduUqs4sI54mSDnAiIkuVPV3uOAOT~SEBfasQh4jPh~NIYhGY9zF~bMHpLOOdwbH5ucJtZhsDwO-OlWuxq6DCgiCaXCyJP8WNGzxrj~zRQRlPYMFcnPK~axBxwyxJSQffFmz8HHXE90VCw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9kOWJkYjg1ODhmMTYyZTcyNzIwYzQyMTk4NjE4ZDBjMy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlrT1dKa1lqZzFPRGhtTVRZeVpUY3lOekl3WXpReU1UazROakU0WkRCak15OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzA5Mn19fV19&Signature=VDsevaMxDN8~0LelA7Ep5NrwcPvd3e1Wh4IWo2mdc7wuhFxAs6qFe4t20~uC8IvieMFN-LmAmXBXzSNEVUHwbkv2aQ8pVgAo-IxRQ9A3uSqqK-d3MbLVedilpJ1yGC9eKnnsE4ysd7K-ubIDbL9lqQZBksyuDKY8nyvHDSoXDOyobsWHf03Rca-nVaiM2ynBk~gMe9c8M3YEvOLiL1PbQVcBaHkczAt2CPgpzfD8yPKMO1JenoEc-s-mWkoqq-XhAHTnwgy2GW7zQ5cKXcVUyZt9lXSW-ZpcD7p6SWe3U2WimXi6wLs~L9uPBmgsIWG9mrQ8gMUwWwNG8xceU2H1Mw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
@@ -10872,6 +10844,10 @@
         {
           "date": "2026-12-27",
           "best_price": 6.68
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 6.68
         }
       ],
       "notes": []
@@ -10926,7 +10902,7 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTI4L2RkYTZiZDJjLWY1MjEtMTFmMS1hNmI1LTllMjZkZTU3ZWM0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05USTRMMlJrWVRaaVpESmpMV1kxTWpFdE1URm1NUzFoTm1JMUxUbGxNalprWlRVM1pXTTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5OTQ2NX19fV19&Signature=prdNkiA4V4mrGYgmJ8ijzBBvcOlHPTfHGa4~rBnuA~8pe4QwcJYjZuAcpnZyuKAYogmdfQwbRUx3cZPWlD3gGP~xk6iUY1hz~ZW7GX63XiqaCYDXxPh-lRSCLjsvHDvty-qCSY0AKIGT0ezobCbsXn4Su0IJYZYKOCmeVhOkJ4wu0wHggx5GY3UJISgWcGiw22jMtw9Qj6hB~Q5bLarOX-I~tRc4MsPUCr1uQpbUFmzxHVQVSGcDIryVSBe3rQVIfnzMUike-OWYMkzY5dBT4M8aTpcVULGWjqSlI-9bTzFzcjW2Wrab96unQpKIiH5-UnSqLlvhOGAT3DPfW4-sJg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTI4L2RkYTZiZDJjLWY1MjEtMTFmMS1hNmI1LTllMjZkZTU3ZWM0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05USTRMMlJrWVRaaVpESmpMV1kxTWpFdE1URm1NUzFoTm1JMUxUbGxNalprWlRVM1pXTTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjI4NH19fV19&Signature=HNuePTW~jDQe8opktxkpsT1Ow~M7M5f9NnDQvmUjBTJBVCwv0VeO2~8gRn50CnH59rKhCW8xbIkAEb83yZ4~qlGEGG-YmMmL~jvtvzgMA1TFrC9yebu9O8JDUHu6scbGi8v3sExSgaiDK0tIy33ggVFltS1p3~WI4Lf-VUlhDffDIJytC3WtvC3afj89fwaktiUZuR8NdHuMZ50EiT1LT1Www0xlS7wQQQgiujPKZb8KiOCg75nOrhwGRKbpeJLdgzNP5REOpAj1uV90PR5WKnVjwGV~54Lea3I3B94HcXpzZTU9iv0Rraq1aSpOaLhyEivaHeirSWif5dLojbUA~g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Giant Tiger",
@@ -10937,7 +10913,7 @@
           "sale_story": "SAVE UP TO 31%",
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzAyLzViZGE1ZmJlLWZhOGItMTFmMS1iMDllLTA2OTg5OWIwMTZiZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16QXlMelZpWkdFMVptSmxMV1poT0dJdE1URm1NUzFpTURsbExUQTJPVGc1T1dJd01UWmlaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2MTMyNH19fV19&Signature=OAydRYW-hMwFWBsp2WgD2RblsaxES8i5i7~V~JoPbEFGP1ieIPqc7EHvy6zDy4VPdYXs3DQTY1t8-BXtEPGHh0arZSeVXzUSRpjKlgf1WuzfjXGL2TwEYG8taQ2CAnjTEzJhdGuDIQvzqR8UyKSRhN7v~tFWdWbIF6EeSfuq2PvUXDhu-e3jM4MnEdjWsVav~LWVci5cXACD4FuZz6wUS7E634ygk9vR7LDqjtUUP-gHlmjzSA5DNqf6cbuwgnraNP9sy5hYepudVy69y5u5Q7z5acGqYQiOfjO2zv~TScvStB1mt7yRskf8mRU5jLF7CoEiZ9x015znrrc0AWuhQA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzAyLzViZGE1ZmJlLWZhOGItMTFmMS1iMDllLTA2OTg5OWIwMTZiZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16QXlMelZpWkdFMVptSmxMV1poT0dJdE1URm1NUzFpTURsbExUQTJPVGc1T1dJd01UWmlaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjQ5NH19fV19&Signature=NhLvAMDJl9ZPdYu3FZco3uqqBfxQb4BTlcux1YV1C6470a0RAchWWVNcGGoiqKfeBXWfDlKXGwrghzfImmCniffGcXzX1i9s8SDL6s5yFyoWfyihSHivqnHSYG5yMn2KRqbWxf2xl~943NMrIFGo-chmVacGklqW3Il96ogFOnVsXXeBrbhKmRkE4n6aIpsF1kkfYYc6vnrBmNHNhKKxdDaoR9wLEnPhxDexhKSowWXlU6FhSjM-a8av57WDQJQijaiFas~7Vwvw0AQRieYUCCwn7Ng7IsqigWo06itc-1YHtqEDpg~zpXlHGznC3iBnCoPtizO3DQJjyxfpG4MmGQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Food Basics",
@@ -10948,7 +10924,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNjg3LzE1YzQ1NWVhLWY5NzEtMTFmMS04MjQzLWFhMzJmZmQxYWU3Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek5qZzNMekUxWXpRMU5XVmhMV1k1TnpFdE1URm1NUzA0TWpRekxXRmhNekptWm1ReFlXVTNOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk1OTI4Nn19fV19&Signature=asg8pf8dD4ExA1hfcGGRk~ZgiTEo5hdGdDqVhzV4KwEzEzM8YsitgdzXRBlhtbybwMkgJXF~hMmSs5ctwwWiZEbTRLlJeoW1Lgm0H1lrMmcU4rkfRctw8QEm9Q~PAcbjl7i~rNCj72jAtUXkOssxaNJOzyMMUlRDYUnz92lx1oSD9Q6XK9lMVJfkEo0S0H2K0pjP3K7hCZmoYmWTT0qORr0qJQOzrq14EEgUOBJ1r0dnjGP1t~5fWYPQC4IHqXJuQ4U3nCNMsgjKKOQbVeVAcijp3V8Tb8baPM8gzHx71XW9XROoDr18KakCB7MH0YT3vq70Vsr-3DrShPut7DT7VA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNjg3LzE1YzQ1NWVhLWY5NzEtMTFmMS04MjQzLWFhMzJmZmQxYWU3Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek5qZzNMekUxWXpRMU5XVmhMV1k1TnpFdE1URm1NUzA0TWpRekxXRmhNekptWm1ReFlXVTNOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjI0OH19fV19&Signature=gLMxH48kvEf-r3wMiXs~yAueQ2TqrANZL~ReEIWTVJVU5SQXn~~ULYZb0bDzlnHSFkgrkVyKpl3Tf~wL29iIUALqUmSEiUeaMhNMpI65rE9sZr9z24pxqTtZ-v4rmZPTetCLJOa9WZY1~9z8ZjD31k3OVjV-w27Kfuqf~K6215XHAr3VNJUfBTBxqk-4maMHvHMzzxSpQVhQb4JQOBm3ooxgqIcqSvIjxlfoBJqMCUUOonEzjIFvlfbLmJ8XN20-FmrRXdoet1fX0ZJ1lQHUvPUe1kxkb5~dU5utuziBvkFsaXCFStcItUqudwkSoFq1iv6ViGe~VazATzb0eJ2dkg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -10959,7 +10935,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-02T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444265648/1797659506/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA3OTA5L2VlMTEwMGNjLWZiNDktMTFmMS1iMjFjLWU2YTM1ZWM2ZWYyMi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBM09UQTVMMlZsTVRFd01HTmpMV1ppTkRrdE1URm1NUzFpTWpGakxXVTJZVE0xWldNMlpXWXlNaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzY0M319fV19&Signature=CmnEVBy6u~J9KEMK-XtGYaBvNDD0tvM5tdLPcW7HL8qPLivAUyngpgu9OuvgZEMrcpgt~jNPh3gXXInTefsAuo2w61wtnqlETVlpDBSnIy9zn5LNZeFScA8IA7-fqYq1e-JV~OBj5fybh4ASmuEx69HxcSaodoiBkX8LVeaFc5YFm-9EMPnAODHIwpP4y9~oWH9Qm6681xGnta9joybe7ERz6bQVf0xYqbw1-fu28yoBAmNElAv8WPYaU6Rn3vI-wHjNThHMDT1iA8DVziyD9hLlaRnYJBeDe88FN4NjXwI29OEQ0JkK5H4yxLI3YPblbZ1dywXc3jRWaaOT5Q1YDA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "No Frills",
@@ -10985,10 +10961,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 4.98
-        },
         {
           "date": "2026-09-29",
           "best_price": 4.98
@@ -11332,6 +11304,10 @@
         {
           "date": "2026-12-27",
           "best_price": 4.92
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 4.92
         }
       ],
       "notes": []
@@ -11536,7 +11512,7 @@
         "fair": 5.56,
         "min_seen": 5.56,
         "max_seen": 5.56,
-        "samples": 36
+        "samples": 37
       },
       "user_good_price": null,
       "offers": [
@@ -11549,7 +11525,7 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9iYWJlZDJkMTA0NzU1Y2VjY2NiNTEwMDM3MjQ1MDViNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlpWVdKbFpESmtNVEEwTnpVMVkyVmpZMk5pTlRFd01ETTNNalExTURWaU5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2OTQxNX19fV19&Signature=KcqzSE8GXQ7F4rIrHQxyDiR5ELQNasQX2YtTcLHuud5JoXQ8g-mI~jnB6TDjELX~9UNNhq7nR8hdrK2ySwu0YesxWudTnT4JwCIFjlFRtgfun3l3auhbTcMOmBtjBP5YkoOBVw5aM3x7FIpiyCpwfak9rSsIms1y8lKuXIbaWmFAhreeAOrfaDK0YYI3hf3bkSnYif~jki6Jm6RebVrWs5g66CAjuBJjBa5G54LTLQU~EAKGpOBSbClZonhRzWc0~mWlfaSGTJJZHvdnlMu-Y~4svgr8uGoL1r3PK90nXvDA8tOz4JGnvdPGl3lCFPbYRFmA0taKTk0qBHN1o8zgdA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9iYWJlZDJkMTA0NzU1Y2VjY2NiNTEwMDM3MjQ1MDViNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlpWVdKbFpESmtNVEEwTnpVMVkyVmpZMk5pTlRFd01ETTNNalExTURWaU5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDU2Mn19fV19&Signature=Ov4k~5p-lLcWtjvjoWwhLV4xSf-PCNu0BjnDztiaOk2O2tpeDlBcZsACgRKe6OG4aVWC-~TmFEPfECP3xMUADYcxd-ATJZT-~PXsXkCnTR4Mz9QxzqmAesNk~ObWe6KEkZiqB1TclDSPM0w50gw99wXHnlAaD819DBvDlZBONTdZ2SKoF461FRF9-6LOPmj-6CpYKCLyaBAAUxDCcaLEqW9xOoSKx8a9kyHQkgA59CqJs7gm5eKo6OYIdaESPkIOFw-DefAO2se~qcCapCJu4glsH4V8ZkEhJVZ8XXPgvppxX2JopNdqS3Sr2X~N63-n5N2d6YS8yn~rnG3QV9YYMw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
@@ -11696,6 +11672,10 @@
         {
           "date": "2026-12-27",
           "best_price": 5.56
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 5.56
         }
       ],
       "notes": []
@@ -11731,14 +11711,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jYmRkNWZjMzYwOTRjYTMyNzA1YzhmOTkwYjVjYTBjMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqWW1Sa05XWmpNell3T1RSallUTXlOekExWXpobU9Ua3dZalZqWVRCak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzIwOH19fV19&Signature=HoA~7Bh17-ohPGgC57~PXvpjORAhXhYgy86BTRILufpbNOOAEmO1bzhUKRPmYgz~dBEhs8pMXOTUP-onfJBQkef1PDeWii0QQrrT3r74-WJ-jEgv3MvxuFNd3W2WW0HMcyuFADAUJCpFE5~kFCrWm8X~LLIMPvwX0~J0eyRQ5X0iDSyGO-zh2xCzS4GkHKqW7VRg95NCFdgj1ZZRnCAwSwr0eDbQlKDZ~V2GIp9jeAQEAen9pPVZbXBnt1wL7uHIfzIjgRp66Dy5TCiV0XP-Anr01IrCqUz41N6Jt6BtE9UHbor0uanJM9tHfBAIzK~3wHsC5nTnN8Hcv6tqyFYBgQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jYmRkNWZjMzYwOTRjYTMyNzA1YzhmOTkwYjVjYTBjMC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqWW1Sa05XWmpNell3T1RSallUTXlOekExWXpobU9Ua3dZalZqWVRCak1DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzM1Nn19fV19&Signature=hzpWuJizMOd~VgOyT~Vp9J0vsNOjyTKA1Yw4-PHFb0Rqvnfqt2n8CTB3T~ovWYQF1WBSvob9uGT0LK6b8oH26x43QDq4pBMjbI67dZLeGb7oVYt2XjFJcNIQOzEfDmgLZ-FwX7cSE6V3UHbdB3iCb0Cq96-3XzfABy04vjQDTAUo0VJR-3nlZxLocfbeD6fbo3JxxMYYF55i9b4oM5NPxEEAAA4k-6LP98xtEcGwcgs4QzGLxHZFwWw~p4rQBr45xKK4W9iFnDcQV8ePgbH5oZHG-WBvNUdOQmBN75Rw12jfv1-JPs5GEjz6-9DSl4QpTu9R5QA0qlOmAdYBfJkX-A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.67
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.67
@@ -12082,6 +12058,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.68
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.68
         }
       ],
       "notes": []
@@ -12104,15 +12084,11 @@
         "fair": 10.0,
         "min_seen": 2.98,
         "max_seen": 10.0,
-        "samples": 31
+        "samples": 30
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.99
@@ -12272,10 +12248,6 @@
       ],
       "history": [
         {
-          "date": "2026-09-28",
-          "best_price": 2.49
-        },
-        {
           "date": "2026-09-29",
           "best_price": 2.49
         },
@@ -12618,6 +12590,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.98
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.98
         }
       ],
       "notes": []
@@ -12640,15 +12616,11 @@
         "fair": 2.49,
         "min_seen": 1.99,
         "max_seen": 7.0,
-        "samples": 86
+        "samples": 85
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.49
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.49
@@ -13135,14 +13107,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mZDc5ZDI2ZTI0ZjZkNDA4MjdiM2Y2MDJkMzRlYzM2OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltWkRjNVpESTJaVEkwWmpaa05EQTRNamRpTTJZMk1ESmtNelJsWXpNMk9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQ1OX19fV19&Signature=NVWVI0DboKHovUei9kf9FAFvk8-fOZdWp4zqwYMKfCodNijYwnyx5S217rjaZwAl3CsEs0BEF8RI3tqGDIqloVGDU6cu0-BJZDHRkL4r7BLw9ZGuCg3lvAA5-3sYWriH7NUGLi88wakm5HmugSDFmJGOiFdlMeCFVdY1d2v4El-cS2B3PFh-8YU3C9m9RFWuauNdJZPSKFDxS8ooumOtFDaqPg-bFt8jqk9mSiG7HzIZUygiO-QY1RGqsi86V3zg2yT3pNuk7Xppaj1mfSAQsethRxfcMPanWwgbpxp~ibMuGiNbPULTS5uqfmZHcPK3FKPxPTmPYNECLDh~dXqAQA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mZDc5ZDI2ZTI0ZjZkNDA4MjdiM2Y2MDJkMzRlYzM2OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltWkRjNVpESTJaVEkwWmpaa05EQTRNamRpTTJZMk1ESmtNelJsWXpNMk9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzcwOX19fV19&Signature=QlPUtJ-LT9Tb0vzP6GkhzhPi3PJ0wTHuQOjikEP1frxAHmY~gddFsMBxR~f3ExisO3btHTF5-J~Qv6hVturGM9DuTbglM9PtWWJs6~ylaj~B4CI8tEqJvHMhsxsoPNGwoW13cay2qHI~B-0qvtCu4lSupiHoxwi2ejFjoF-b37FMirAL~R4bAgz9-4UePgih3lBCCFhG3zD8WCw35d0ypq1GXEqJ8RDXb9NapmviszRy1f~DNAZRJxHVzFLT4VOYMNZGZ2KhrJ8LeYWrKmMsv3NVREfcBxzX7uS0cvd3VlgeeOcxVJzocRkApu5qQDj3J6FcVPCoSaEdUyCB79H4Kg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.68
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.68
@@ -13486,6 +13454,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.68
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.68
         }
       ],
       "notes": []
@@ -13505,15 +13477,11 @@
         "fair": 2.49,
         "min_seen": 2.25,
         "max_seen": 7.5,
-        "samples": 61
+        "samples": 60
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 7.49
-        },
         {
           "date": "2026-09-29",
           "best_price": 7.49
@@ -13788,14 +13756,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mMmQ4YmZiOTA5NDJiMDkyZjM0Njg0NDViYWY4NzdlMi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltTW1RNFltWmlPVEE1TkRKaU1Ea3laak0wTmpnME5EVmlZV1k0TnpkbE1pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NjEwMn19fV19&Signature=Yt7AEsx8~bADpRAgUYU6I0XzYbFkgYN1McfvjqDfnNPne60fhI9QIgB2cfOVRMEqiAElTt8dYtsvynhZQy7u8XYyEGR-hFvpYkoE-3lQDaI--2rHzE0HLJDjYpUB7EjW2Rkf25CQAGx~WT5JKWP10AhtrkB4wozB69dnEKhlIkZV5peMziLpV~hiGlfewh68a9Clo~UB72s2b9~p~EyCn1ji8QYfSQnJGCantfybxcphoWP0qO8B-oDPS3L~VZcEjnsv6Nrrx44qcK4R2X3qz5U89MY8sttmIl9ilEzz50b-lZpa9IxsTDRoeZz6cpaqcv6sZVXnO5XABLdM6UcsUA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9mMmQ4YmZiOTA5NDJiMDkyZjM0Njg0NDViYWY4NzdlMi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzltTW1RNFltWmlPVEE1TkRKaU1Ea3laak0wTmpnME5EVmlZV1k0TnpkbE1pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDI3Nn19fV19&Signature=iR2Owt560RieH8CA1-eNIjV6PyRe3QnKCEr~a7ZfGxTi~C6lIhWT-sJG1L-DwJwjX68C8KlPUYAaaZT0k~BxUE6WlUuD9cq2BDqn8dOzFZTeTL8mblLGrUBOJfv2qa3l7LEN18E-pB092ByKqqWrq1TsNpAfTth8gp4x68QDbZYJMUx16vCqqnDFFlX9ndowrBX3W-70ULigJ2CTOujkdnLpPu6m1gaz54AcxiDq09Gt7WgMFWe8uNyBHkySZLK-xl4iYyMi0SH1pOQzNqi6Bwy7WXMuwoijpPqoa6ga4a7hJdpXpR4IDEweziNNqSTo-UNfSbkdFWhpaKaMNDGMWw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 6.97
-        },
         {
           "date": "2026-09-29",
           "best_price": 6.97
@@ -14138,6 +14102,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 6.97
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 6.97
         }
       ],
@@ -14174,14 +14142,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9hYTFiZjJjNzMyOTU2Y2E4Mjk5ZjRiNWU1NGNkODZjMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzloWVRGaVpqSmpOek15T1RVMlkyRTRNams1WmpSaU5XVTFOR05rT0Raak1TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQwNX19fV19&Signature=SJsRYOJyKNS~rk0yJDDksS5GpJ~po88hJi6dlBfzef7TiS7~HepqxvL4kf~8gi2PMlJlnyYNgMVoNxvwluQan0OXfazVIwr3Z-zw5dW4umDmUeGpnEe2ebp1zjUyE9v936Yfx5CM1jfMA1Gl2GGR9SvVzifbzNLYfG2CKKrqNF-QA1rr5rr~gZwnJAz5PpP~N1eM1xtQ3u-0R2m9vBWQ1RiAEoHgQ-O5fBuv7IfxvJau2ePo69O~~zvReq8UFajg8W7Aw-fbQOuNtldjJI7nUYqLkU0BuitcN3DrDPcGaS2u4wxF8MdjfGImpoD~hnbxclxF92JOZzNy1X0ij3DUwQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9hYTFiZjJjNzMyOTU2Y2E4Mjk5ZjRiNWU1NGNkODZjMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzloWVRGaVpqSmpOek15T1RVMlkyRTRNams1WmpSaU5XVTFOR05rT0Raak1TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDYyNX19fV19&Signature=JkgKZhhcjGKDli9-Onuy8n-H~JJsMKnaPwAysLMpnAGZbbSo7n2Qt6qgR1HaFnwCRJX03Eg1tSGk4oTq-ozRg~qH8~wkoFYzmMs~r17-Ah-2~83urjy63TN6B2ZZkiCXywm7z2IrrVPd7UoigRB45Ch6BA42mw20VAFgXjpD5gd7jxp45uRirUsv-18UeHl8xqm4lZOFgrdx1iHFyVCHNhYHp5w7e~rcWrf31Gtf7XRDEWBzYpFGiZycNei5n4ez~X8jjrAX56Z8fINm0fS0Z1RnZM~WnH1NV7pIP~cntBXObur88RkNUopJg9V3bxf-rOEhzIOUlxB~0jRTMfoSkA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 5.27
-        },
         {
           "date": "2026-09-29",
           "best_price": 5.27
@@ -14465,6 +14429,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.97
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.97
         }
       ],
       "notes": []
@@ -14500,7 +14468,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNjg3LzE3ZDc5NjEyLWY5NzEtMTFmMS04MjQzLWFhMzJmZmQxYWU3Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek5qZzNMekUzWkRjNU5qRXlMV1k1TnpFdE1URm1NUzA0TWpRekxXRmhNekptWm1ReFlXVTNOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2MTgzMH19fV19&Signature=BMwY5kBUunjtVbVQL0Xz90HO3T9MfEWRCw89uz9PnU-yjAJ5qsHoCrUXzxLn95WjLVOMlNEClh77o4gff98Y8dOFBg0tnxarQy4r2cb87S5S2rXXb5Acc8p500CkKnl-6Y0sdTVsvDSAwTX0yySVf38IWc8PXAGWikPHCJX~doMx4lqZ9OSd1SGiY4t38EyvZQBV8JP7WQL-chJck0vuECcfHBp9m76FhOKELYbztWeHBTrRrYBzkYTFszvOd6vn66rgBXXfOtudNmQTnBgptK7dzlrcfXOk7BT1jKtJj9LSERCXSN58oIvEZ4sMlxwaHe2lgMn2wAo8-ERQprPG8w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNjg3LzE3ZDc5NjEyLWY5NzEtMTFmMS04MjQzLWFhMzJmZmQxYWU3Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek5qZzNMekUzWkRjNU5qRXlMV1k1TnpFdE1URm1NUzA0TWpRekxXRmhNekptWm1ReFlXVTNOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjQxNX19fV19&Signature=aSHinK161xuRLvJyup2rdCVR63H2J6JhqqlDJY~uWb~g0rnWhvevR7YRyQ1mCyxVzFOM2ANLrUFeicKIotzHqQAPqttbETKwDBJMth~ZkzzyFjKf2YDyFHCbzVc8swkiRQwUCjewMroJLZtjkjuSGSmORVPpdUcy2Bvk5X0QDvnswcWEWY3nbn79SUGXIE2pFV~7RK-MNHvwGBK-qu3cOmbb867C8GjIAmb7KJMVdwhr-eCljSJw4hucV3TfOg-zsBTx~oGxKDzmGiXxHZL8BOiwnLzoUf4EARBW1obObVXQNZn7y7ZxY~709kodhqzdN6duWASITX~gSgrDg0JaHA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -14511,7 +14479,7 @@
           "sale_story": null,
           "valid_from": "2026-12-10T05:00:00+00:00",
           "valid_to": "2027-01-07T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2NzQ0L2JiNjE4MmE0LWYzNDgtMTFmMS04YjE4LWFlM2NkYTdlMzQ2MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk56UTBMMkppTmpFNE1tRTBMV1l6TkRndE1URm1NUzA0WWpFNExXRmxNMk5rWVRkbE16UTJNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzA2OH19fV19&Signature=GPOaRcSw0tnyoyJyvV-dc1GD~~mDZ01tp8gpQVy53qh9wvJx0sEPuqWgT7w25fitxpEtW9FnAEKr6nIF5KkBjXEiAqXNT~NYE1D7TQWql8rEwGPZBEShiFAyVTmOW3ShKPgJeZRBY4ujWCvt9vu60bcMVgP7CZY9H59pU8dvUMqF6UJHQPnzBp5JFNddCH0~iMcVLBci3Ja~HFJpoUJaao89~jz6GLe5uYt2uAq3-pgKzXsvJSI-vcbiL4roVJk6qHH4~1s-IKK-ELwnuMBlGhUq-fpYlttQB1xM5Hl2TpHGUL-BBDtVJ~OoiXJoRqWJIQofmp3mc-IJCcQacAVhZw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2NzQ0L2JiNjE4MmE0LWYzNDgtMTFmMS04YjE4LWFlM2NkYTdlMzQ2MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk56UTBMMkppTmpFNE1tRTBMV1l6TkRndE1URm1NUzA0WWpFNExXRmxNMk5rWVRkbE16UTJNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzE0Mn19fV19&Signature=cA5Rp0sQmPhCK3CUzhHqH4mz9ewMIatdtY~8mtPvG1I4eRKziEE1pejlvKHhMIBnv95U41~VAoVN9jxHlVrME6p07VXyYuUfhEQM7ODQFFm11vuH4Ldjj1DZh6vQIuX8OlLAWwWQkhpcNK0qc2URRcIDGmAWpPt3T9uX0DS1YAn1UbTlpANhCtT8jT4Q0rI8ObtDH8JxHJ8h6RmxuLxS0MfyXe60RGdu48W98L0rAskBgyjNTirn9dW1iOZvkEo7ocd-S9xnG57so84RS8kQ2lp-5v4cKu-aaygT0wknQ-5N-bc354p4nOUORj8~v~ovL7~-aHp97ctDtdWjnHq9qw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Your Independent Grocer",
@@ -14526,10 +14494,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.49
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.49
@@ -14873,6 +14837,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.97
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.97
         }
       ],
       "notes": []
@@ -14889,7 +14857,7 @@
       },
       "best_price": 6.49,
       "best_unit_price": 6.49,
-      "median_price": 9.99,
+      "median_price": 8.99,
       "thresholds": {
         "good": 5.0,
         "fair": 6.0,
@@ -14908,7 +14876,7 @@
           "sale_story": null,
           "valid_from": "2026-12-10T05:00:00+00:00",
           "valid_to": "2027-01-07T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2NzQ0L2JhYjBiMmU0LWYzNDgtMTFmMS04YjE4LWFlM2NkYTdlMzQ2MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk56UTBMMkpoWWpCaU1tVTBMV1l6TkRndE1URm1NUzA0WWpFNExXRmxNMk5rWVRkbE16UTJNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2NzQ2N319fV19&Signature=G97npnDKbfi~BuW8BsWfK6c0JF7notMTGdS60Ekx9hTGA-2KRjUmg0pb4WdGahHntzBv4VxvI1s7RVNhQN0w2lVkLw4six7rqSeAi3qd9UprgFbXEGpqscYQojGo1Dd78NY51ufzYHhGbJrbNDUEsoGdZkV8QK3qWSTCcfhITtlt5FVi5KmO~XtDDNX54qIlhKk8UH3nHPQz34UnNoaV5Fdog~7f90zq1k2ok-rJ89ubCSqx9WHP51QHIb8Lo0HtAgFcHPMPpyJRcnkM0DAFsoTXZCbRPfZfIgARGzI7hZJOzhqR7QERfXlYgL2OV5EqHJVGWBeVhKMeXyfUr1Bqmw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2NzQ0L2JhYjBiMmU0LWYzNDgtMTFmMS04YjE4LWFlM2NkYTdlMzQ2MC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk56UTBMMkpoWWpCaU1tVTBMV1l6TkRndE1URm1NUzA0WWpFNExXRmxNMk5rWVRkbE16UTJNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzM5NX19fV19&Signature=P9R6LZUYQI18rHmekoJAq3E5J7wgfzijyWNaQBoTWsTkeAz9pbuKaConwzQ2bLTLtUpmNDlD6tgH9~I6GGymIXCSe6aJZWTO~C3UhLT7gxLcfQuxi8UfN1d4rWrFsIXKPGNif3cKEtrJYiRRTkVq0~t14R6mu9KYeR4ZsfHqvMGiHTGetD3m38PMuB4hhd7RYblss~yWePM8k~bWeZ8VnKXDUSF2oyWY4NQCcw9EOVaihCnYe9NGJ3yR7bfZvxyM1u8yHnZ7R5H3yzH~4hufFk3N3wgkJyxQpF2J-zNOI1rgBMbRWnWvkYmizZPlZo~bOrQzD~BKywumy~K6-ueG8g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Food Basics",
@@ -14919,7 +14887,7 @@
           "sale_story": "125 points value of $1",
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDQ0MzQ1MzYvMTc5Nzk3MDc4OC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5EUTBNelExTXpZdk1UYzVOemszTURjNE9DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTg5MTU3NjV9fX1dfQ__&Signature=Lp0ieGL2LKKzoNBJYQxAyQxMxZWM7Kf~OKXo4j-DdhN2R0Yj8Mcyeqw3h5DYuohS~V-sxb8lUJVXCfxadXf0BPdG947fxy-Llky5DdaXo4hlPDOTEX6ogtgNGdrngMI3bVJlzCgTbyf-yc1nVszO1DhE9C9gWCLyVJshvpV43hxC4a40u6mj-G5sIin6L4lrFnkR4cOQnc8I4ZPqDDoT7kW2Cy81YKlY72haYZwYlUnT6ZDWLNsH3oA74~Ts2U2HaApU0X2tAbWQZCUdpaYKHXbBUR6NN581NBhvfjbuf12a9PKDPUp2vQA0h8pQ0vX3dch0UPtZGUkvA9A48mp1YQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDQ0MzQ1MzYvMTc5Nzk3MDc4OC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5EUTBNelExTXpZdk1UYzVOemszTURjNE9DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTkwNjIzNTF9fX1dfQ__&Signature=AUNRZ3PUmQqt9mpVUuBXkX97FF0rY0cgiMSeqj~LuRcN4vm-IjC5SCqWl-5OjK-Ge1g8~UaS9Ul-UweGIbfI7LR9QYvoKhqBEFanrM~bM1G~tO4u1KqohAmI19A9B5d4Lyc9TxkTBM4bUZjDvP7xBRNKuRyH1AKOYr8rbz6SsoxCU2TdbRJKOU8YndWls3ql14BzMRDeE9UkC7WJXbiKPhcjz-NyFy~ao9Qc77BeuyIJtHRsULTScjxt55oWfuxNpYl885fao1f9ZL0uO4qPiMB89gIFKaeFKDv6TVnsi2cQrMkltWGn0PXe45R3zQHeISdQTuhmvzaUmIQaf-XBPA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Real Canadian Superstore",
@@ -14930,25 +14898,10 @@
           "sale_story": "SAVE 28%",
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA2NzQ1LzdiZDBkYzFlLWZiMWYtMTFmMS1hYTQ2LTI2NzYzNWUwZmIzMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBMk56UTFMemRpWkRCa1l6RmxMV1ppTVdZdE1URm1NUzFoWVRRMkxUSTJOell6TldVd1ptSXpNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MzY5NX19fV19&Signature=asPyX4G696KO0SzacrR6BjoWRyBlbCDYyWk1pNWW5DJ53pd74UR-a9S58pFYcfIHlbTudwVChSjKVntkFuHbO6D9GlF-ZSb6r7HVPiNJaYNvTOGNeKlO6qGYmRZItUywd61imN-3b9~ho4iuZw5NlTafOgS-bAq67hSZZZWVMScwqHR6GllPeY4frzP-WjLwFpDBp7iiOstkNydEql48STbkNiV1MwhZ2aAMolTUIecbKpsnjhmivEYc-LW-zjdnAbAxuIl30elkhXtEzXpdGp2~i9BC615JCPC6IUsyEi6A5bTKB0qSDyur8XSUQkk9DkOnbmQnMXSRGWYdoUndjQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
-        },
-        {
-          "merchant": "Costco",
-          "name": "Rio Mare Solid Light Tuna in Olive Oil, 4 \u00d7 160 g",
-          "price": 14.99,
-          "pre_price_text": "Online Price",
-          "post_price_text": null,
-          "sale_story": "Online Price",
-          "valid_from": "2026-12-21T05:00:00+00:00",
-          "valid_to": "2026-12-28T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEyNDgwLzI2MWZmMDcyLWZkNjEtMTFmMS04NjdkLThlMGMyOGM2Y2U1NS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFeU5EZ3dMekkyTVdabU1EY3lMV1prTmpFdE1URm1NUzA0Tmpka0xUaGxNR015T0dNMlkyVTFOUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3MTM4NX19fV19&Signature=h-PEwyjt9BDSk1lYDU6PsIQCxgtyDaQhQDxDXxDZ1FsqeYRahfmdNVsqZlmkp5cBSjY-LB0aVs6m8tZoYO0v3uM7hsi~ZgANrHA8nuZj77c9kLOsS4X4SJUrVXHpKupIYcCNFXM~8b~kXTy31CvkS-wIgm28b-tjhHl0Xa8fUjrJrzcxAD8BU3~qw4uLJ4ZP2Rh08EAxMxt5vaiEJ6b4BTCUclJrctyiobC9mZCdVXimz1KWDvUEzxk7SjZ5aAkhS4tZRmNZLMWvXaJGTjnbR2W~pXWqh8SBJ1SD8a3gI6jJtNux9lWog0NQbXmWXS8s8HU1FOxl~MiYJpitv6e40g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444241169/1797646275/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 4.0
-        },
         {
           "date": "2026-09-29",
           "best_price": 4.0
@@ -15292,6 +15245,10 @@
         {
           "date": "2026-12-27",
           "best_price": 6.49
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 6.49
         }
       ],
       "notes": []
@@ -15346,14 +15303,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81N2NjNDM4MTExZTI2ZDRhNzI2MmRkYTFhY2MxZTYzYi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTjJOak5ETTRNVEV4WlRJMlpEUmhOekkyTW1Sa1lURmhZMk14WlRZellpOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQ2NX19fV19&Signature=ZwHmmzhvlWsROyJBmY1YiPU-XbCAuHFNoJuyzyM8tKwx5DgIRIiqj8S88th8YLPY9aRd9IfPN2yf5UwIjX4vCSne9wt5UQGZVo1l6Vh8pjfUy0cSyPCxoQZ0FcGua09JArODlD4tIi0lQWJBdi-gGzepVl~r9I0J7KNFgt2XRoqyvieu76b-jut1Amm7BMTnj-gaAYA7lYQBqVqOQORThWPDrbWOpzbxkg0P4FNAQfFa~wL2dd8gAh1yqzIg~qDZ4T1TBJNL9~DOG5G~R4zI8i7GiaUYS1MMRs0e8zPecrHbtguTmSlWcGX7HiVimli6SZP2NjmLtigJEr0GvwDlFQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81N2NjNDM4MTExZTI2ZDRhNzI2MmRkYTFhY2MxZTYzYi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTjJOak5ETTRNVEV4WlRJMlpEUmhOekkyTW1Sa1lURmhZMk14WlRZellpOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjYwNn19fV19&Signature=JywwIE2LeMW0znCW5P6ymSAelaTJfcjqaNIywdNjTtE1zUcK4iEo3RHJn06IvyLSQ1E2B7pr9jOkFeY-FqKmburf0fj-dezJKWPWr7eTl3lVlEGbYGZfZUbwNaKSqNtM-XQbkOgvajV9D08NVPa3KnQnAnzx3e1Mul25SjCVA5FvClzbBysoRdbVi~3u4-tuvCijoa0hKne5UOGA2vVqncNuSWiRp2ErEBHLk654JL7GqSWcfNhfPgoRlcfk8AzOt7eSbwa3ZUvYgJQC9FVd8g8cz9Hozio2iNu9CIz8hk4yjDeXYZDnaRdEIaihkVZHw3X6LCJgXB1MTptEM2ok~w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.77
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.77
@@ -15697,6 +15650,10 @@
         {
           "date": "2026-12-27",
           "best_price": 3.77
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 3.77
         }
       ],
       "notes": []
@@ -15732,14 +15689,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85YTA0NzYyNTJlYWZhNTVhMjlmYWM0ZjYxYzVjYmExNy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1WVRBME56WXlOVEpsWVdaaE5UVmhNamxtWVdNMFpqWXhZelZqWW1FeE55OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQ2NX19fV19&Signature=KZoScbktfv2eSDas~i2sHwrJMaJVLCbfFZWgJ53Y6t-Kwk48zgbfCLr3kD35cAWsAmbONHKUFVyo64c1zpWO9TIQuKpq7rCQ9um6xOMWcfvvhQm1UrjOeK6ql5MkZmHlN2lnWHqCVoeHgM3bgtvND4TdToNJEcdZrQnq27Q51LJr8SUnS7x-3VRU1M5gAx5BnR2Vb3t127oE9DK~Cai9YotkkRhlRIr0mckSrZcPlwaZ9ojoKmVxWyVH04Sj3aT6i9pIe5nGZ31d0rGNQrpVcc8Ogczo7miGb~GnTfOCbQVBeZhD09125OU7EqlilLG4p8jZ5gPulWSGr2baVTtftw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC85YTA0NzYyNTJlYWZhNTVhMjlmYWM0ZjYxYzVjYmExNy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzg1WVRBME56WXlOVEpsWVdaaE5UVmhNamxtWVdNMFpqWXhZelZqWW1FeE55OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzMwM319fV19&Signature=Y4gvlljsl4bR92yTOa-56QB~LW~AfcWyj0btGmLR1QMbO3Z0BI9GFa-V9vUy3nxXq9PkIuk3khEizgY988a8lNu7oZA51uRmJyWd0wtUgPRWjZ6HNb5wzCH5t2d~1WQUhpsi~lAoBgAfTsdYDCC9mUMvemRc9ZnQmD8vh4C32v05GYvb~lsT~dNFJaIqyHL1nE5wmjTXcPLNKl5C0udaGk-yW-CoGvqHY2DTBbC8-ZSXSVchJ90Q5dT~KiQUMfgp7cFVF4oUL6zV1NTqckJhwZ~pKouayQ9nWGcXgtJ~srbu8bve9i3pNODSQq2ZzOCDTw6ttvjgI9KSBdAhGddZkw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.49
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.49
@@ -16011,6 +15964,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.18
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.18
         }
       ],
       "notes": []
@@ -16046,14 +16003,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81ZGFmMjRkNjE4YzQwZjJkZWNiOGU0YzUwODc2MmI5OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxWkdGbU1qUmtOakU0WXpRd1pqSmtaV05pT0dVMFl6VXdPRGMyTW1JNU9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQ2Nn19fV19&Signature=rIoVP-KMOU6C0VdanF9hKBQAj4DZWx2AvO8SnT~hhH~hm9mM4NyCrF~jB4D9b14~G1yWwzr6PcvAfAAsGh6dPFNW6LFCFQJ~g2F8OOhLtx3MkGtSAf41ED5ts9jUuO6KDHA3i1xlh5K08ZsND4ITWzr-gF4~8FnAJaTFrn-afUIogcT~6anN2pfrBQj9xsLcOEInzGSwaD0~kv8uTQ0b6eGicqqU7rpZT19NP8IFv~IBKutL~qYNDWkzNsYglv8mqAKZ5mCYlscOCBwRH1gA6vYhD3NclC~YkSdqdnuQFh~ZFQeM6ET7bojbO6cn70pDH-0mmTOVzBPQPbBX-ojeiA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81ZGFmMjRkNjE4YzQwZjJkZWNiOGU0YzUwODc2MmI5OC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxWkdGbU1qUmtOakU0WXpRd1pqSmtaV05pT0dVMFl6VXdPRGMyTW1JNU9DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDYzMH19fV19&Signature=mJ9wFgH-VA5t464UYSnduTFWIE26-ziaq9X9Bxi9jtC38k5eQVA5fzrDmaLCVpch6I~IA7pthShl1tU25Lrv6dvgnBKsYGZrb1MrvCNXCYbzVJstYGxSAUA1PLH4QmOhcOrhdIUb51rYBcGzUpdmr02USYdb40IydtxHaVIowAjo8oWtYb6ocf428RaOmcAuPN5MPmpU8HaTIxxqLz7aNbRI~TS2c3U1gV92qKbKXrIqM3aplOr8Ip~282mbNaeCh1L-wL0SAY9jKHDaIYYJPXA95LXpIUbYvoW-xoCBbEokGYt4G2NeuXc-g52QG~VwKiBoUIlxGNEbI7HC32Cg-A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 4.47
-        },
         {
           "date": "2026-09-29",
           "best_price": 4.47
@@ -16224,6 +16177,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 4.47
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 4.47
         }
       ],
@@ -16377,14 +16334,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9hNjY3ZGRmMDYxZDQ5OWIzY2YwMzIyOGNkYmY0MjdlNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzloTmpZM1pHUm1NRFl4WkRRNU9XSXpZMll3TXpJeU9HTmtZbVkwTWpkbE5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQ2OH19fV19&Signature=lzYFZKqKNpacXZ46WeKN09Y~QJ1-Wpbgh3FHiOsE9KTQ2HmNx0kXWKCaJGDw~Ej9qORabC9J1AJV-DF5RsV~7KFkaGoUkXE2Q0lBpGcfFFdDWqn8pGra1AdmNmXqSJtcm8A08UyoMnH0bA~tsN05pKLPWGPud-7Vq06yyX9LZWhjOoU8zkKnqInX6674ZOPlKu7pmMtTzSto77rZeM54LLzQ2vkswMN5GYI~Vn0OjHJFrr3~0BUfoa~atR40FtH4ggsJVaHxDVxAhyxI4S7cfQVWuHPVm792Eds1ltSdb1mKjiqaklnkBxN1Ymbu3N2iUBhd45KzEUxBswgUpAdKlw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9hNjY3ZGRmMDYxZDQ5OWIzY2YwMzIyOGNkYmY0MjdlNC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzloTmpZM1pHUm1NRFl4WkRRNU9XSXpZMll3TXpJeU9HTmtZbVkwTWpkbE5DOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzE2Nn19fV19&Signature=p7n1C7ubJsxG~6GVSthvgrpSIYq1NyD~c2i7YMZyN7nkKiXHjLD~hFWW0REvtAfdBnp3qp6DURpOEnQRmWRw1Qq2i~URG0zrxFobklTEP22C9qN6Vz0RluXP4l4SDLljKnuBmiEbUALMmFmClI3DMB6suQeWyZJdeXCn7vpdcY3rI7PGplYvdGVTCtj01wXT97pXT0G4QZ8~jzfUlnhRWw5-SXseahnLCXcMn4yLNtOKVStMJmIuIHyKkiEBdI-C1a45771NmCB1oxpUgjDAHpSu2iOMgEaAy9qQTZrt2bTetTkC0Byz7xHtZ-0peejSmCP0Q0X4gWwEGzEQDLs44A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 9.97
-        },
         {
           "date": "2026-09-29",
           "best_price": 9.97
@@ -16728,6 +16681,10 @@
         {
           "date": "2026-12-27",
           "best_price": 9.97
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 9.97
         }
       ],
       "notes": []
@@ -16750,7 +16707,7 @@
         "fair": 4.97,
         "min_seen": 4.97,
         "max_seen": 4.97,
-        "samples": 80
+        "samples": 81
       },
       "user_good_price": null,
       "offers": [
@@ -16763,7 +16720,7 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81M2FhNjExZjNhNzA3YWM2ZjM4NDhiYTdmODA2ZjdkNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTTJGaE5qRXhaak5oTnpBM1lXTTJaak00TkRoaVlUZG1PREEyWmpka05pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NDA5N319fV19&Signature=f7wLAIkm5ef3-qaZeuO--Wbf2VgEfZhB7iHVuKJ0usUEyUfz5w-olrpin1yowZJl2DLLhHD6EDMfW7eMbZW8VAsLfiM0xTNMeN1SLfeJGehoafVZpClf7VU4BMnFzNSWUCi8JHCBwWJ~PCL4Dt~r43UIw3C-zLGIjRcgWpQzVoYZd0ZTX8Xsf0pTibd5UPMIfmrEKgftKW5LYP-APhU6915-N2Ehynq0agMiQZPOXNQfho0vP3D5ix-Mh8a~Vr25x26ShwuukJGwB2Yk9IPNVzDcTmi-J0Snas~aycJvDTx-hmPc~yvJZKwJMG3z0jeYWeo~r8772A4csNuceHEp3Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC81M2FhNjExZjNhNzA3YWM2ZjM4NDhiYTdmODA2ZjdkNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzgxTTJGaE5qRXhaak5oTnpBM1lXTTJaak00TkRoaVlUZG1PREEyWmpka05pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDEzMH19fV19&Signature=ZVo54bAFGx9-y7YMCpRfsS9H1R3XiHBOI-vGpJluwASvFXrudDMWBCD5Hlc1kdP-AwiET1LrsAc53Ksnw5PKLwjlegZbVMg5n9-mG70lEnyCMOEQY~OLs3f6jyqQMrtXhcQZsWa8hF36fO~uUejgTKUv44xhom9eDBS36K7S299p~aPf7G5J-rrHlTB7UuUbiV8YdxQ2qGnks9KVWqmYC1f6BGPc0iUFOKJF3-T9DOZUazQCMuaDPr2tkcjoDdMjjEUz1xi4dpYvg90MQY5BiHNO9hEFgbMmqZdopDSmNeOsUu1cmvcqQrPkcJM3lfn5Dt7lHSO7qIty9tD~mbwOgg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
@@ -17086,6 +17043,10 @@
         {
           "date": "2026-12-27",
           "best_price": 4.97
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 4.97
         }
       ],
       "notes": []
@@ -17158,15 +17119,11 @@
         "fair": 1.88,
         "min_seen": 1.57,
         "max_seen": 1.88,
-        "samples": 36
+        "samples": 35
       },
       "user_good_price": null,
       "offers": [],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.88
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.88
@@ -17341,14 +17298,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8yNzAwNGZlOWE5YTFlNzM3ZWQzNjk3OTZmZGY1YWMyNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh5TnpBd05HWmxPV0U1WVRGbE56TTNaV1F6TmprM09UWm1aR1kxWVdNeU5pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3Mzc2OX19fV19&Signature=N3d~rSVujngGopClZwj0ZytAnax4nkQ8IrEgjiomqyj31nz17p1mL-cXt2YOBzoVs1waYa1yXR21~M39pOhsXSklX89cfHIG~oNTYTcQcEeyPoOFRc0XxCGyi4V86xqc6w-r5qXjBW0VVXjWNYZf6aytLLZBXdHVGzKx8dbLESNx0keZO6lwdQS1lgiBSBCQ2VdnMjHVH3JhjWcJ4oe6NWgpzbbsn8~vUXMC5n8M7c3twNMvsxfkYj87nzzUeLohlcPgZFVhLY10f9GQHoXF8WZGAjQJEisjj2Ima3xGM8G7VYmStyoRRZpv5-urBkUpV-u6u6smOhB-Lij9An4ODg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8yNzAwNGZlOWE5YTFlNzM3ZWQzNjk3OTZmZGY1YWMyNi9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh5TnpBd05HWmxPV0U1WVRGbE56TTNaV1F6TmprM09UWm1aR1kxWVdNeU5pOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDYzNX19fV19&Signature=HNdWqWHvUJrtOM~tCQ~8JoTcHkPga2bSLwFzoa-BIM-gZl51g5vlUDI8O2QAxnrpOlzcWnf6h0odJjIxmN5FH3gX0C5hA72Z-qEYYpHXX61jv5M51RQz0t9BGE019ttQvLgT1ffKrEizyn18FbS~kupgzGqZWWTmTimi0yE4Yxa-kasg~4pDt-rMgVRw5x7dWkTnJ9qtfZ0dPV9dp7jKfNMBt3B2qeRXeZH92QaBGOfDahmT0a0qBYGH0hcqHt6Vj420usNdBh8EMf7VNZCQN-i6JPK7MObpNm~DfKibU1ZutcLJL7vBu7EX6kTPRl7PUuVX3TILH-vQypbHmX4XHw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.84
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.84
@@ -17692,6 +17645,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.84
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.84
         }
       ],
       "notes": []
@@ -17714,7 +17671,7 @@
         "fair": 1.97,
         "min_seen": 1.66,
         "max_seen": 1.97,
-        "samples": 79
+        "samples": 80
       },
       "user_good_price": null,
       "offers": [
@@ -17727,7 +17684,7 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8zMDg4MzdkNzNjYjY2NmY1NTBiYjRjMzlmNTY2ZTYzMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh6TURnNE16ZGtOek5qWWpZMk5tWTFOVEJpWWpSak16bG1OVFkyWlRZek1TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NjMxN319fV19&Signature=CBOqfSn~zTO~bxR9-BYwLh3SzOvLYyyRBXuLbEDdr3S4ShWxjoAzqGNrxerU5mc2KD6CGx2acJFbHBoQh-33BjV2o8JpGCCz0VS2jLhIZSKNKU9oJZlstRTrX6tmUUTYFH7Fsj918Te7ZWeVbnjUOOqX-XJOID-pD1G8UV-hyWqN6Yp04CXF2d6p607dxR1lE7hQQMdhHV3Fbst2Cxw9L287WSMuVJgCBxOY4eSCaM-zyeYFljDHCiWK5W6I6sJnkNO7MWvHJRJuVzpoTKtiedTx~0NKrJ0Y3jYSwjwQ3-VXvXO8OUgZYJKwAqaHTTDUUipg0lUI1lOewI4eZTmNig__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC8zMDg4MzdkNzNjYjY2NmY1NTBiYjRjMzlmNTY2ZTYzMS9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzh6TURnNE16ZGtOek5qWWpZMk5tWTFOVEJpWWpSak16bG1OVFkyWlRZek1TOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzM5NX19fV19&Signature=ZFYrxIO4EdD-Ssd4uSBDGv7vP1vYlDgPGxR~f0iAabzbvAc3yQrAK1MMsZV1A4YDI~Lh2lBzFDfu0PFSw6G5KMWSEETdPKcsAlvR4aRfSBWkQ68J3tMVsoz6MHgY-rd2BgYvX~uuxb2jBR3nPmJQ1acLqIhPOtL6fRQgQBGvMrYvqN9Wbufips4NvI2iOCRecJwD6CJqjVUWBoVgv6dvuXAR4p7gZ9GlKbbnEU3I82MXczM~U8I1iAZKlyV0AcOzIP5005tOZuRR9-XTACvNtAYU242DwbmrG7PP7YQlD1QwXwMsuFzthABKjD0ws-0Kay11C10pyQzUrQJJlPuM9Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
@@ -18045,6 +18002,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 1.97
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 1.97
         }
       ],
@@ -18092,7 +18053,7 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQzL2U0OTZiMjBlLWY1MjEtMTFmMS05MDQ5LWM2ZmU2N2UyN2I3My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXpMMlUwT1RaaU1qQmxMV1kxTWpFdE1URm1NUzA1TURRNUxXTTJabVUyTjJVeU4ySTNNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkwNTc1M319fV19&Signature=sccLVpgVYoWEVM~TTFE3IXw125aoIL4H9xTmUAQAX1V~WhT885coKHhVDFpxwxXR90NnXBGUnYtpYHLK7hrnxqRCqkT6qQtxC8iZ87nAYUpsOoE1JHuE3rTkzScWaSjjWSTzvSlQJPcAW6gqNVG~ojYGCo2x5SawOEPnlOXBnCwTnhrqxhnKfNIM9h810D~-OYfTY3ua0ZDNbHqynZATSQ~JNycI3xDap7vzCocr6OordMoWm4cD9-Ai-SBqKhCECpe0cYV1-X2eTT4GAGPCqAL5dVCoNdW9Js3RbvIDYbyKG6STFJ-WthShUmndTIxCKFHReLmBuPNZUfS0e33ziQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQzL2U0OGE4MzYyLWY1MjEtMTFmMS05MDQ5LWM2ZmU2N2UyN2I3My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXpMMlUwT0dFNE16WXlMV1kxTWpFdE1URm1NUzA1TURRNUxXTTJabVUyTjJVeU4ySTNNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjI4Nn19fV19&Signature=Hp1IguPTq5BfoESTATFpBHrZlv6gF0TeK~fqTW3kEd7RISze2jVNyVuu5YkOC8dbS9fOSbNEF0y-nuDow1A37IXjA7B6hYGQcc3NUGexgb8Wgfb0Amd8KQLqSEJY~2nyzqDva-mvkSWPr-HgA~FHMmA24Jh14TSbDCguLYCVxuBdUALVTFVt0stk0shENY2hc~lgfTCzFPRROxHv4C0g50fhEub5gz2ybtZkBorX5VjP8Xde9QJJ2lycGT9JTPCcEFHz~pq-f6hg4YAlzH0KofkZxsl457oPCMWCOyLAxWE-QNM-tf3II719jw-fAFxmnN0j7X6fVDiKjrWGltexSg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Food Basics",
@@ -18103,7 +18064,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/443990051/1797451149/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNzEyLzE1NzQyZmEyLWY5NzEtMTFmMS1iMWRlLTEyNTNhMzYxMzhjMi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek56RXlMekUxTnpReVptRXlMV1k1TnpFdE1URm1NUzFpTVdSbExURXlOVE5oTXpZeE16aGpNaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2Mjg3N319fV19&Signature=de9wdZih~tEtQBpuqfVm8caGzDEYP6cz4Jc8nBpdQYZVzltS9X-DFIYMYj9P21V~vN0sz2oJyzsiR4J5xtogMHD6NMoNq42721LQxuJQ-OhdcAr2rRzwx-OVdFpp6zui5s34gUqudYE0KiC~hZ-sSHt~NdDqpqczIPm0dAwy10EcYSHtouBvzNsOP9ItGKgHJsx67GaYn3n1choVBaWJ-JPUFC-jMyhyq2PZrcOS4Hrg1AmrGXHfbVyPsURybaC8BQYkbH5wljGJRnpApwAKM5wNqJWv3Yrvggkp0udZnPMmr35CLiYM9oRNuiQVQdVqR21h9doEqLTZ7w7m2KDXog__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -18129,10 +18090,6 @@
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.5
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.5
@@ -18475,6 +18432,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 3.0
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 3.0
         }
       ],
@@ -18530,7 +18491,7 @@
           "sale_story": null,
           "valid_from": "2026-12-10T05:00:00+00:00",
           "valid_to": "2027-01-07T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2NzQxL2I4NzE4OGU2LWYzNDgtMTFmMS05NzYyLTlhYmQ4OWI2N2I1Yi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk56UXhMMkk0TnpFNE9HVTJMV1l6TkRndE1URm1NUzA1TnpZeUxUbGhZbVE0T1dJMk4ySTFZaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2ODgwNn19fV19&Signature=kzCsEn32QQ7J2v6Nx4m20Q1twAsizpCgwqkeT9WVaZECQbbAtpO2gLZJ7lhQXK~o8Lxs5JxFqHPCwA1iGcDlcYfdPC0k0~cB37sP6CLFq3KxKKm9-dfC953uZAmJO9FJxAAwbsbtDjSYH~3taHlYcySbBorr90Vt3WAB2KvX8~BZHiYktTApP-9JuKVJ3FDzvUBGfDg84Mqc9HanI3ZhSgS486acjz77IiXhJ4wR1HLvXN3TV9ISR0tw3YW5RGME3k~0Zx3-9FzKbuH0qhiPLDydoIkK1G3e8PyxAXOjivIljlSq9ZRU9bGCFWdh1P~oouF4b84bzu1WsbYoAylp1w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442982314/1796765432/extra_large.jpg"
         },
         {
           "merchant": "Your Independent Grocer",
@@ -18552,7 +18513,7 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTI4L2RmNGEyZTE2LWY1MjEtMTFmMS1hNmI1LTllMjZkZTU3ZWM0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05USTRMMlJtTkdFeVpURTJMV1kxTWpFdE1URm1NUzFoTm1JMUxUbGxNalprWlRVM1pXTTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MjgyNH19fV19&Signature=j6y0k0ragi8XqLGR7dmX9RGYlaxY8Y5GeTVWh7B1IDMfGeDwrKlD~J8-YANUIFBVHj76DXNxsj2E4PUbi7SwG~kFxLUKhMfoGm3C4KDzG-k4B34QupcPpbckAAY~UAYp8ELdfp2-eDsZJJkXwRG-e-bmSMKWW1FjY2mE0ylQemLlEtKCXcL6Qh~532cirSQbp74S6qDLkm~bwyIGB2fpxUxRowT4NG0vC8hqT7qKRIB9VmZ2pp-fPq132XNjNnSS3mUYknayrmL8974xQefEZLJHmQpWimV0x3Xe2jmZ7YmJzNgHUNesb58B1Dedgtwv4gIYF2JcEDIadRfmDuMHBw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTI4L2RmNGEyZTE2LWY1MjEtMTFmMS1hNmI1LTllMjZkZTU3ZWM0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05USTRMMlJtTkdFeVpURTJMV1kxTWpFdE1URm1NUzFoTm1JMUxUbGxNalprWlRVM1pXTTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjMzOH19fV19&Signature=LENAKgbFPutaFiRIDQWuTejaRtnV6PDTpeT7haAhEardfnX3PY14BJaofCkVSVu3xHWR-GayZZ1NKswXRCN1vIJzfRUjj3DX5M-y10HKWrTrNZ5Ore5xV7RPEzVlUNyKWhT4x59piRKa939~mjEnWh7Vs7gwwhefHr8qB1S2ybnb4LEfJJ0q5jRPxGQOzCJUmPj2fPjg5-M~6goWsXTESFvjepFZuAOGSkCCRHW6lyQ4qTPTaIIV7k42SShasQZzaJ3ixf2CZym5OMnrdVOfwGWCJivTjeV5w1QEONDcWmDNcgl3OE7Vs3gOYsymsk7bv4saWk8B~UC9jKsz8Avuhw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Real Canadian Superstore",
@@ -18564,17 +18525,6 @@
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/444241054/1797646270/extra_large.jpg"
-        },
-        {
-          "merchant": "Costco",
-          "name": "Caff\u00e8 Borbone Crema Superiore Roasted Ground Coffee, 4 X 250 g",
-          "price": 19.99,
-          "pre_price_text": "Online Price",
-          "post_price_text": null,
-          "sale_story": "Online Price",
-          "valid_from": "2026-12-21T05:00:00+00:00",
-          "valid_to": "2026-12-28T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEyNDgyLzI1MmM1MjY0LWZkNjEtMTFmMS1iNGVkLTUyYWIxNDI3MmQ5My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFeU5EZ3lMekkxTW1NMU1qWTBMV1prTmpFdE1URm1NUzFpTkdWa0xUVXlZV0l4TkRJM01tUTVNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3Njk3Nn19fV19&Signature=Y4MbyPTa4oeI38dE421vFa4-g1jXtR2Nr~U5~kTHlvuSFnBQkhd1j7xcKHVM-BHsbjY~CLpAbueTBJrtJ7njRI2Tljn6g9uVK9WA8h5O0icJnK7dydA-DB9qrI0c3c94lY7Mw3YIu3oH-QbP4yqgywGQbbhEPucVxZpM7CPDQgcMc7v8XNdk-sz4xj3RdBXU8VNn4UzUaJJjkigNLFRdFfWtcsLUvXT36wuMpvITL2RoTh9i~3vNzcBtGJvbTzsMI0s2Dy9y34MzXXHgNhZjIBvmtyaqEEgsGyS3nsnysS7k0rVII7AdwbN3M0wIgAU6uNikXq0KLiohxROv77raAg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "No Frills",
@@ -18596,14 +18546,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/443961743/1797451136/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDM5NjE3NDMvMTc5NzQ1MTEzNi9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ETTVOakUzTkRNdk1UYzVOelExTVRFek5pOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTkwNjI3ODd9fX1dfQ__&Signature=mE982HatqXRDty98FSovOUIHHkkAB72iTKHTkuJWXwETX98p4M83dSXMg52T8wfWchCPxwqhE69cT5iWklnV5mTbP-OAyt79pnwKa0M2BMk9rg~6DfDJujiYRPyLwBbSnrZek04v9p~6gHUt38ky1onSwhA-8PrUIjx7s~oXd3kRezEGbDYfQJ8EVpVHuxHNPaD5OuqVFXTO216mTkFUu7nfN-D1IvJWRZqyc1GViKmhgxhkUq37CmMlLwYkJ22~S36bwaGXnJy8H32uSKfjYhO-Rem3mhQlhiwFbMvjASZKmxe-bAmV~jKJAprX3gTPRWaf2plIvLQEqZ6HaxoZlA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 11.99
-        },
         {
           "date": "2026-09-29",
           "best_price": 11.99
@@ -18947,6 +18893,10 @@
         {
           "date": "2026-12-27",
           "best_price": 10.99
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 10.99
         }
       ],
       "notes": []
@@ -18982,14 +18932,10 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTY3L2Y0NDc0ZGIyLWY1MjEtMTFmMS1iNTNiLTZhNmQ5OGRiNDJjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UWTNMMlkwTkRjMFpHSXlMV1kxTWpFdE1URm1NUzFpTlROaUxUWmhObVE1T0dSaU5ESmpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Mjc4Mn19fV19&Signature=EAmGzD9vCc3TeBSV7IbtJn4IrUyj3j5p2WtIrSpou-ANyHQkU-uexvPqIWil9IHz4ZaZUrFlYJUsggY5iPrSLcaJlRnu5SeyKw62XasqEMHuQMKCuFSQsgWYyJWbDu~oZk~PqweQIrU-7-dAowx84wviUCXdAljNtFgSwQe-w~rMdPg7pEZrCCIKBGxqH7XqVDHvnZQM2ch4kc4s29U5kOWmQHI5SbanD~NYZRiHFRpZeGgT~0mCF1PiuA1kllTrVPTG-qglaO-PsbMknRIT6SfyHabS7dUq6ODN0LWS-4kOTTtq5Gejgf7hkR6ulAaEV~qRdSMpUfBeYfDAdQmMSw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTY3L2Y0NDc0ZGIyLWY1MjEtMTFmMS1iNTNiLTZhNmQ5OGRiNDJjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UWTNMMlkwTkRjMFpHSXlMV1kxTWpFdE1URm1NUzFpTlROaUxUWmhObVE1T0dSaU5ESmpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjIzN319fV19&Signature=eRVUsPuUZRqJpJpYQLvfRPiRwvVN-e3rNTuAfBG7Wbk6q6-4SgMeZyK8iqt7f51Xm19BFbmz9Dbu5OmX-SRjuuZ~Bl1agI~69QK-Qttife4He9HfKtlRvNkLH2S1mffPz8Wf-CRfZjCKBZLu2ldAaJ3nItz1-Fub9h-C4U7dr~7LPt2H2HVGgdj-45n5ZA14yfpAFZuVRjaSTDHO91kRsYfIIiHWTOU08yUP-RvOzItXTv6yeTfZU4XI81Z57O-n91eVseUvtAw4rK~qGI45EiPtQM1QqySalhzbV1zZwgGde9WCBUZzYPFKGerwv0ADmAWN87qhSkg4uswc94yd3w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.98
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.98
@@ -19241,6 +19187,10 @@
         {
           "date": "2026-12-27",
           "best_price": 3.98
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 3.98
         }
       ],
       "notes": []
@@ -19276,14 +19226,10 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jNWMwMDJlMTU3MTdhOTU0ODZkODc0ZGJkZDI3MmZhZC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqTldNd01ESmxNVFUzTVRkaE9UVTBPRFprT0RjMFpHSmtaREkzTW1aaFpDOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NTI0Nn19fV19&Signature=iRCbRsEsY5NiCcgFkGbaZLFwB3KfR0~hdy3i9aFGCbxY9ugwvDmQjYpD8k3hnIxIPNP8yqfRTRWeTqlyssPUoM-yNFMLYUNlEDrYB5KcScpXmSWxP65TcoP1ZMoFImOinsZ7XCMBD1gz590KzlR0927ZPfVbbOFqpHGzKZW-Mm530wnOjlpb7cpns6JtuQx39r8BHYlgnScbjJRYBH4k6yxC3c8zjBYo-KXM8m0UdRWii2s-3NYmPE~Bl1vruQSpl5u~obkyYRYYUTWP4Ao0KNsA313-ad6rUDooOEdhLCyS7GZSs1eQ9Jmu0hCxOLdfbuGv4RHhdQ~-P1Mw26QbGA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9jNWMwMDJlMTU3MTdhOTU0ODZkODc0ZGJkZDI3MmZhZC9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlqTldNd01ESmxNVFUzTVRkaE9UVTBPRFprT0RjMFpHSmtaREkzTW1aaFpDOXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDA0OH19fV19&Signature=nBi~5FvsTA479XNR6G1Iro5ZRrLDsAf0~rjasRM3wpPRR23IHeIxFyHNyAzIJaclZfoABY6aZy4vsmUvzQBTzhP8MqTbsYjbx8D2tSSySz~3f6EOabRBogiSMVdP-6QyoNV9gbC8D1qlwiIWk2ElhlvS5QlpRB0ZYNPC2CwmMzCCC3dr0PzTQKlKfBo2SUzsKLcQ92a9d38a7YJk7Mxfcyesz82o7OINybC0BgR05G4-08wS1gDLQX0My0lKNidbvwR49~GkikJOhQtYMNPMsb0vgAHwz~qsVnRYqAc-6XVKjKZ0z5FnemvGCcRRUGLk9LfbbyHkmV~fZaqX~tBiBA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.37
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.37
@@ -19627,6 +19573,10 @@
         {
           "date": "2026-12-27",
           "best_price": 3.37
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 3.37
         }
       ],
       "notes": []
@@ -19662,14 +19612,10 @@
           "sale_story": "SAVE 1.30",
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzEwLzU5ZDlhMDllLWZhOGItMTFmMS1hOTk2LTRlOTRiMmRjYTMzOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16RXdMelU1WkRsaE1EbGxMV1poT0dJdE1URm1NUzFoT1RrMkxUUmxPVFJpTW1SallUTXpPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MjgzM319fV19&Signature=ncOjy~ApB96hDTjI2jTq7z-c9z8UPFhTULmfteXBu1USZo~oEs5okZ2rqA0mmqZOm8kk9oh11nbC8IGi0Q9YMPVoPKkTehuP2qvGqvDX2L0eWpVAgdMrOMYnl0Qz33A2PeTXHU4uWnFwdWjmLElrAq8nHGY59vyDVEKQJTMNEFmZryIaRsAKqM8mLMzs0pptoyzUIq5jv2jnZUvddfI2sLsvK52AponwoutotxXob5be7HIRPaHZ5HueI0nMNUIZQTtqQiK-rdihdLyV~s0w0KoBp5e65M~7~22Axzb4-k3OvAmyp5D4gSgrwIlwAAhtJedAF8SMwYdq1dCJ7ozcAw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzEwLzU5ZDlhMDllLWZhOGItMTFmMS1hOTk2LTRlOTRiMmRjYTMzOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16RXdMelU1WkRsaE1EbGxMV1poT0dJdE1URm1NUzFoT1RrMkxUUmxPVFJpTW1SallUTXpPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjI0OX19fV19&Signature=Ve0-nfx~-imhpXZWnPDGhE0buEUAa8DxJlla2~OHlMVDbbaW8xXhUJOtRRlnhVTusF0gp9D25K1SZxRowJELhRAoD3K1~m2ZRlOdVSzhwEZcgPVLM-IKu1MKGovyDp5OT1Ck7b7Z0PdnLNUWilZanCMGW9da2qbXNUFSh1Rw3pioaIaYLSVs7hplFwDYlCwyxi4fVnWzUq0mhlIWR9HDQ42sSPeyKWBsO4I1U3yQCqT~VX-r6S4foEXjtvudziOzY5wvhkz4HnkuwO1oMEJTugb-fD1HHxj-m7jT0tNFrQXFoNm-qpqxwmgH4pKsPFe2d7fQB1szM2hmJCZICE4WOw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.47
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.47
@@ -19753,6 +19699,10 @@
         {
           "date": "2026-12-27",
           "best_price": 2.97
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 2.97
         }
       ],
       "notes": []
@@ -19775,7 +19725,7 @@
         "fair": 5.0,
         "min_seen": 4.68,
         "max_seen": 7.99,
-        "samples": 61
+        "samples": 62
       },
       "user_good_price": null,
       "offers": [
@@ -19788,7 +19738,7 @@
           "sale_story": null,
           "valid_from": null,
           "valid_to": null,
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9kZWQzZmRkMDA5MjFhODAwMWJkNmI3MDY0NzlmZjc4Yy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlrWldRelptUmtNREE1TWpGaE9EQXdNV0prTm1JM01EWTBOemxtWmpjNFl5OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk3NzQ3OH19fV19&Signature=N2sLifzEOkGOZfVzSsK055dlAbdTfCkWL9U5CoQbxBw2LYA4qiU26TPK5ZDuSAEJL2Ih5LDTxActbWbfFJXfD5L66p~uGmmSEnHVlSa91q3DbccmaOXh0s22MkOcKYzM51ZozaPfqJjVPxEv-Zn83u0hqXFiLrL4hVirOca1uUjWAlwv21yJJMfqWBJqOxxUJSrmFswPE0T7VWx3qGubq~UdZEOWk1TcgBqEwUi0Q7zMim0OfHxOBAZ3iGTm5vSWxckn70lPyUrYgPVC9XxLFB-3QPx4GXZ2Zvobz9En8FWEprMolcvY7hVYSwXsFi9EqSNgZdy27GpG14aFP12TmQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cHM6Ly9mLndpc2hhYmkubmV0L2l0ZW0tYXNzZXRzLzIzNC9kZWQzZmRkMDA5MjFhODAwMWJkNmI3MDY0NzlmZjc4Yy9vcmlnaW5hbC5wbmc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0hNNkx5OW1MbmRwYzJoaFlta3VibVYwTDJsMFpXMHRZWE56WlhSekx6SXpOQzlrWldRelptUmtNREE1TWpGaE9EQXdNV0prTm1JM01EWTBOemxtWmpjNFl5OXZjbWxuYVc1aGJDNXdibWM~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2NDY0Mn19fV19&Signature=bHnLfzyx4~XoUzqC~uNxrkL-SrOMO6XabsTEC4EZL2q7Hxq6g0~n8fGYf3Ubf4EiLwL36S0rY2xxWXw9s5CPU6hkL9QHkKE8w69g1X1lfM7jogOqL4734xh4jJuwD1aebWDe5a-Pi4ezMl2kHlTX2y5mKMwBy4vA8UkWA-H6K4bgy~btS4gbzF4~hFtNfsvzemefiAAvZ93lgPd3CcPy2svgLYnPJKtVTI99KLuXqizA3emLwXG3qpTwk9PSwJIDjxilZan3yTosZTkoP-1niEaUEzWYhmG12I4dKawDuRcXNSID6m6okXzbSaOrp1OMt9bf50rYmIKVBoBxFlXRWQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:162:140"
         }
       ],
       "history": [
@@ -20034,6 +19984,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 4.68
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 4.68
         }
       ],
@@ -20348,7 +20302,7 @@
           "sale_story": "SAVE UP TO $1.20",
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzEwLzVkM2QzMjMyLWZhOGItMTFmMS1hOTk2LTRlOTRiMmRjYTMzOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16RXdMelZrTTJRek1qTXlMV1poT0dJdE1URm1NUzFoT1RrMkxUUmxPVFJpTW1SallUTXpPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2Njg4OX19fV19&Signature=VH49gf9QRn3ZbmIjpq9jjbW32futnG4bsshj2ere-CQaA~03OARPLc5CiKubajsiYhoIxWXutYwtkDauO~ywfqH99NfLbOya4a545-8AFSf9F6WQnD4fx7kMMUv1RMypkRyxEprfcMShbw85Dxj~RSeIB~jA98Px~OXI5izeyLqZgp1fOZmbiUo~98ihbQMYD5Ttth3fiXzdYRDyM9nHULjEQ~~BhqEFVbe4LXnrGaSaeAuGlhm-Zr24J6Bltg4qmDjezV8LrJC5ZsMpQeRpkMaYpbsjiIcHVb0So6VBp2HQLJ-BYoKVY4yCLJigSffNw2JJb~zrF5kljFGtrJl72Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzEwLzVkM2QzMjMyLWZhOGItMTFmMS1hOTk2LTRlOTRiMmRjYTMzOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16RXdMelZrTTJRek1qTXlMV1poT0dJdE1URm1NUzFoT1RrMkxUUmxPVFJpTW1SallUTXpPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjI4M319fV19&Signature=WmLKwE5WTi8TlPgoz2jTeNAn2F-VEoY~Uv492KKDBTJ5kihkPQo83Sn2XWY596Ynapl5KzN3eWYsCuYfYjfUbLFjEjUSzaL39aD8d66LRFbmWqdmjaQwJfQN3U83P5MLQRwlK-dJPxEY56q2nioLe7Uv5lYK3KRXUxOIaY5to4YyT2OlPAC6g3xyjaxh7jKD6QnsT3Jy9m12StaGxmqyvIJs8X~wjpdTHEJ7uIgxF5d11dlyJgDFz8GpVXuYNjhPpbLTISIvnoH9rLoKSxuLbnZoLqYJwRTo4XJJdDCMvCjyJqdDMUn1PiUtDKa6LLECFVxejchZ46YWkeZPTTxcsA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -20359,7 +20313,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-02T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444441181/1797973453/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/444441019/1797973427/extra_large.jpg"
         },
         {
           "merchant": "Walmart",
@@ -20370,7 +20324,7 @@
           "sale_story": null,
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQzL2VjMDY0NzAyLWY1MjEtMTFmMS05MDQ5LWM2ZmU2N2UyN2I3My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXpMMlZqTURZME56QXlMV1kxTWpFdE1URm1NUzA1TURRNUxXTTJabVUyTjJVeU4ySTNNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Mjc3N319fV19&Signature=RPb9aVKNzNApWI2NjA~poYSocCz29cnYKr6yGhSoJaTIIej5M68bWf8J78gc2kjCz9Z92WO4w2qgdIKk0cNaO3nOh5TJDDgMgberAQ~PLF8vB~TfiAP~SIMwK2fejEStaEzsQPdd~~ml8D3K6q2kAsrXT3oDP3c9l~AmferGkbW9MihOTY8I9IgQQAusr3Y4c~ILeq3eKAVdZtutb-Pum0B~rG0adD33j8RKQMJNWRDeAyDIOQSoS-g~sIApw7Ry6mVSDtPd-RnbChjLL7WcR49G1~efbaYV-543UVfLqRrF2Giq5E7tuF1bkU7OW1ykhnWv27GXEX70r0zU~R7h9g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQzL2VjMTEzMzJlLWY1MjEtMTFmMS05MDQ5LWM2ZmU2N2UyN2I3My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXpMMlZqTVRFek16SmxMV1kxTWpFdE1URm1NUzA1TURRNUxXTTJabVUyTjJVeU4ySTNNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjI5OX19fV19&Signature=iZYUacIZ6cMhsjfG~sRmZEWbPK4WFeX1eKRP99QKqB2c0mUOeCIw2k~KMhBZs29hgD50xELPZ94c~QQbL5TccnbvSuwInCg2pkiLW4KTfnd0q04i3aapB807ZlllajE71qmW6SpVkdFwkmv6dTTkOR~MGpTUm5ja8VKhssNwLbFM8BgSZaG~0cgeWy6IicRWmXzpm1lFjaaW3zC8xWOWAbaKor5xMcnbdsZ0hnK1shAUgeNMSFbdFEFFI51lMqXTNRietTw~QRvJJFtujTE0XUDXNXMjnKqOLheNfuK6WlUQcfKxbklhYcwWjpk42uleKeLwZsnIhp~3bC2A1RfD0A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Your Independent Grocer",
@@ -20382,24 +20336,9 @@
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
           "image_url": "https://f.wishabi.net/page_items/444250139/1797635996/extra_large.jpg"
-        },
-        {
-          "merchant": "Costco",
-          "name": "Doritos Nacho Cheese Tortilla Chips, 730 g",
-          "price": 8.99,
-          "pre_price_text": "Online Price",
-          "post_price_text": null,
-          "sale_story": "Online Price",
-          "valid_from": "2026-12-21T05:00:00+00:00",
-          "valid_to": "2026-12-28T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEyNDc1LzI0MGQxODAwLWZkNjEtMTFmMS1iZjc4LWNhNGQyNDhmZTcxNy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFeU5EYzFMekkwTUdReE9EQXdMV1prTmpFdE1URm1NUzFpWmpjNExXTmhOR1F5TkRobVpUY3hOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5NDI4Mn19fV19&Signature=lGHrDmv-f96IPsbV144ezTIz2eP-Tn7xz7oRfkgoos7DPGo60QEa4eZA4jsxrb4v7eikGxatgIOEdEWIVIpNtsHgayHHiqEOWEs9szj4I8ZQUXIBv8Tosf~Qys8tA07r51ZEtJO1Q7p0w5mwMKuLIAAhFqI2-v8j32Zp6iCxTosJVIsAQSRgBQyn9r04BUaFOIx6W3pTbeJLLCxsT6gT5~E0iNfD9-zBIkxFBglQ~csf8S~10XNlKq7fWoWAWF3Z2quJpLpKqcG6ScS7DeDCAEMvna-7LLSvV9T30ROmgXBSikqnbXaOY8QpF2Jvdx8lWLCSkvFvlU2u9NaakTMsgw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 3.0
-        },
         {
           "date": "2026-09-29",
           "best_price": 3.0
@@ -20743,6 +20682,10 @@
         {
           "date": "2026-12-27",
           "best_price": 3.29
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 3.29
         }
       ],
       "notes": []
@@ -20789,7 +20732,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA2NzM0Lzc1YzMwYTBlLWZiMWYtMTFmMS1iYTg3LWI2YWJjNmM5YmNkMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBMk56TTBMemMxWXpNd1lUQmxMV1ppTVdZdE1URm1NUzFpWVRnM0xXSTJZV0pqTm1NNVltTmtNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5Mjc2N319fV19&Signature=h7Hho2bajy7jwVSB4K76zkxRMWH1IGpWcgJRuSvGJOvEyQvNWRyzttnzxrd4ZAwgY~m1jjm1ymNC8tFbeAPeTAzwP9wpthrgjOXoBFToKDqFbjyPtPsRRkh8-3~vZVqYuOG~6ob56Rr1Zd0WFAqfBwmCk1Q7MzIBWt-umr9N-fWXFZY9bio0UpYIRptU1dNlGW11YVDxv3rEJw7PoSK29QQp14SGF-klB6Bi876czu6GcAABnQFlsps~Kd1-QPoEFxWoTUQT9DNWCSbwOpqlB0BHMJx9u9v1Bub0r5W4sxjoa7xrvPOyxJUOvHqCY8S3SCdR6MVoC~GWL6i2ex8RxQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444241043/1797646264/extra_large.jpg"
         },
         {
           "merchant": "Metro",
@@ -20800,7 +20743,7 @@
           "sale_story": null,
           "valid_from": "2026-12-10T05:00:00+00:00",
           "valid_to": "2027-01-07T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442981168/1796765432/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjQ2NzQ1L2I2NzM3ZWM4LWYzNDgtMTFmMS04MDMwLWVhMDIyNGY1N2I2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpRMk56UTFMMkkyTnpNM1pXTTRMV1l6TkRndE1URm1NUzA0TURNd0xXVmhNREl5TkdZMU4ySTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjM0MX19fV19&Signature=Lq25Uf2o6sS0duNdmq2PJ0H1y9NOX5AzfW-3H751GHaZr8pDbpZYLJYPR7P2YK0U-npD4RxsDXuUBjnuBbCVhPPrr-1aENKkwecccr2PlhEvVRn5vu4WezzGXZWC9-MuZ9THzPUYUO8mRiu2NTlb69yHrsSDxW5o6zjYsC-rklIVfadl7N4-BsNrDg1T6YSRrSa5BsrdKi7jK9N29ZSZCuvveemyN~9I5nrEdBorlR6La~scjBhmP~2HYakLck4aiHavhI3BeSQICrblSTV9Asvj5z6WACQJBcav2YQx4Va9MVpUTbfaYto8n1RAqIyoXRJRg~-wIDCIgmJEfP07gg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "No Frills",
@@ -20833,7 +20776,7 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTY3L2Y5ZTA0ZTBlLWY1MjEtMTFmMS1iNTNiLTZhNmQ5OGRiNDJjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UWTNMMlk1WlRBMFpUQmxMV1kxTWpFdE1URm1NUzFpTlROaUxUWmhObVE1T0dSaU5ESmpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODkyMDY1NH19fV19&Signature=bLnLhrVTWZkWumFXZ0mwUVwWxvX0TIQ0K963GlUC0jFJ2KWTdhhBpvUf7mbAzpJp0HJaIha1ZNvyBbxPjcWKwRoJAwH1KnkKlJguYAY9wHKAgt-v8DEUS2T66bd56uGBwiIGXLb0e1a4RPvJZNSeD0~DXZm1rdczIJ8jnCPnokQ0Gd7ENAn~B3eK0KgOkt9lXxJ81O1~8rA9hkJAzM9XA8hwyHs1Lz0Hm6RzHuUfgbvIdWvFB4IdasagXYaj34epRefY3DX3fh8gAPmTo7iH03DPao9aUbUcaEskKADjcKHnrL1yT6fT22iPsho-ojgwgJxPsbJI0rdk6mY7J-SpPw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTY3L2VmMzY4NjFjLWY1MjEtMTFmMS1iNTNiLTZhNmQ5OGRiNDJjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UWTNMMlZtTXpZNE5qRmpMV1kxTWpFdE1URm1NUzFpTlROaUxUWmhObVE1T0dSaU5ESmpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjIzMX19fV19&Signature=sGCxS1hhFfLNA9AserfINI45QpVCgV2dBWmaNO1QA5U6GRQf9P904EVUfvzD2Gwq9nEfEoXTwwByZNB3o1ImVN753EEEyc~xtnLwjDmrkjxTDYdPaNrtndvHiOvS~wmhJwWt9ACpblfAKT60IVaYzuW7vNb~y4qsRiClenXQFrX11A4kNA36BizVIbrobRHEB7SQUzTmMsjabCHWvpAYxDux9RnqW0CiV6XY4XVXRXnXUKjTwzBY1qSW58B~Y6CiIsj1X~DmJdrw1FqwMoBqaeHO6SsPJbJHHnRtfmwLrB405owkD-sT24Y~wJhUWZ4VXo6eKfFO9XMeg5nb4PlsEQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Giant Tiger",
@@ -20844,25 +20787,10 @@
           "sale_story": "SAVE UP TO $1.20",
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzEwLzVkM2QzMjMyLWZhOGItMTFmMS1hOTk2LTRlOTRiMmRjYTMzOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16RXdMelZrTTJRek1qTXlMV1poT0dJdE1URm1NUzFoT1RrMkxUUmxPVFJpTW1SallUTXpPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5OTUxMX19fV19&Signature=IjxKKTcS0iVFaJVCiAlDOu2va-DrBfCzI4ctajKjQB4xPpr0u7EkGUert~OUfbwmgNid9Qrxiu-1JGdyI2-vALJIgTs6whskZHCbr5JbnToLXuOelW24jpoZUNP-TFlttc2QZ~j2vj~8LyxpSL4iBDHsHgEM15gKvNPyw5v75k0IqiNcoEGOigbGcQh4-gTE1iKe-xe-ak8VvxZO1rQCovIX8hY~bNBLfr3r4l-qxigv4yAe~iFR7ugq0keNj7dPnZuS8A2g4vG4Wsc7HJ38TmPQSwnq2LVV--oTVfTflIV2bEwZj1GNLbu8Zw-ijli7rpRPj0~Ev5AreEhS4ZfjFw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
-        },
-        {
-          "merchant": "Costco",
-          "name": "Lay's Classic Potato Chips, 620 g",
-          "price": 7.99,
-          "pre_price_text": "Online Price",
-          "post_price_text": null,
-          "sale_story": "Online Price",
-          "valid_from": "2026-12-21T05:00:00+00:00",
-          "valid_to": "2026-12-28T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEyNDc1LzIzOTE2YWNhLWZkNjEtMTFmMS1iZjc4LWNhNGQyNDhmZTcxNy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFeU5EYzFMekl6T1RFMllXTmhMV1prTmpFdE1URm1NUzFpWmpjNExXTmhOR1F5TkRobVpUY3hOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MzE1NH19fV19&Signature=Cd7GE5JSHWH0aSx31FnG5Y2aMiCGJcABqwpf55wJ1c9kC-ZQgi1890nHAGMXboOF269BEo1Bza9VNNlsgK-0I1VNcEUo6w-C-pPx9w71kIkUa4zQgbAvzGyDIiHpgQsRgssr0AdJnCVYbPixa6RyqnHpjjJArpgQk0csEFkSyfxxkQC9B3be9d65sQMVdKKk-4MF5msNWyIhAKWfCgT3Em8qEbAf9TRL42ow7Vo2LgVF4V49HhmZJsj2J17uWMr9VCQd-zfUYEJ0MWJ207H-E6etRQX1LinizX2P0s6~bqI425Rpm3kHajte9pbcTvqU7y947wRGKcqUEwoouKPDuQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzEwLzVkM2QzMjMyLWZhOGItMTFmMS1hOTk2LTRlOTRiMmRjYTMzOC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16RXdMelZrTTJRek1qTXlMV1poT0dJdE1URm1NUzFoT1RrMkxUUmxPVFJpTW1SallUTXpPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MzQ5OH19fV19&Signature=QnUcG9AoKEsNyOZZkCte4KorpX8sefRpsPxYm14KC9S21mPT10Srwc-Hv-H4jPFaFevvB63W~wxZva0vB7Cp3h7aG4SoNxV9GNvMd0vfeDKDbdYa8fDcBRqPMfZ2GluN3-wT-0JCiHq54DzmdzdrkC37sEnhSGNutSEXWAFnkv6WnL0GJSsRPVx3RZnd90x1-ktIZd3u2rE5cxdG0fFH-im85EG64h-1C9LmawpYv31siHhisZup9uw9F3TkMMO8CxgDmwVS0y-aQXKwvmEG6xlIfa27Ih9qI1nlwdhYdgNw4vsjTWsOJPjQRjZlTqxM~kFvqz-9pyLCC5MCuomOWA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 2.88
-        },
         {
           "date": "2026-09-29",
           "best_price": 2.88
@@ -21206,6 +21134,10 @@
         {
           "date": "2026-12-27",
           "best_price": 1.49
+        },
+        {
+          "date": "2026-12-28",
+          "best_price": 1.49
         }
       ],
       "notes": []
@@ -21222,7 +21154,7 @@
       },
       "best_price": 1.97,
       "best_unit_price": 0.0098,
-      "median_price": 2.28,
+      "median_price": 1.99,
       "thresholds": {
         "good": 1.0,
         "fair": 1.47,
@@ -21241,7 +21173,7 @@
           "sale_story": "SAVE UP TO 41%",
           "valid_from": "2026-12-23T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzAyLzViMjFjZTE4LWZhOGItMTFmMS1iMDllLTA2OTg5OWIwMTZiZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16QXlMelZpTWpGalpURTRMV1poT0dJdE1URm1NUzFpTURsbExUQTJPVGc1T1dJd01UWmlaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2ODYyNX19fV19&Signature=hbFVT29HK3XzSrAgFwjvbzWCgEn5csRLGaCjoXuFdkjZj8-vM0Mjbrww~8Dq90EgKFq1Ye6xQnKqkXr9Vsf9GcZUU0O64eyQJOrIDoCQzaHLSop74peSKYZyUUkolGNwe-hkz8Z0uwQY71~39A26v7Age2SH-Xlly3HYa0sY~u8gGKphLDTuy-Alh4l8LmqOZl2hSulVMN4oFa-DZ8qDuqmgde54s9O0Sq0zD6LWLQHn1G5qIO4eSRSes~PXCXw3fx162wto6jSnuj1r7FxVOXWp-kZ3mfR5MZy6Y22yjRAfo4Ux8TNkWPzIoZ3GkuHjS0~odai~1hA53Ee0WWaicg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzAzMzAyLzViMjFjZTE4LWZhOGItMTFmMS1iMDllLTA2OTg5OWIwMTZiZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBek16QXlMelZpTWpGalpURTRMV1poT0dJdE1URm1NUzFpTURsbExUQTJPVGc1T1dJd01UWmlaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjU0OH19fV19&Signature=bJdsgVTfc2mannc7DRrC8toTJ~QIa~M47gYUUHBQDZeueOfwmsktDW-5aR4EipoIRqFiqnChC8~fdRsVAfDubOQuPtkjyL6gDW9tlN7G~vxd0z2MLd2DuaTShdhSvaYdoPzTZ~HzyT9QRSxpvBjadkEW-wK2Iy-HnH8HeeLOfFrOJxU~XqEcvrToO6YoPD8RxqTsX-bdOmI1GH~eD8DYDmnKeAnFZY~zg1B5bNLtmsogXZcbLJ6oYchLv8LOFQWzZVk6kklIZ1rz22ux9ZSH4y1Y3Ryh0e4CH6h0qrsWzHyCMtV9VkPFjCCZSaIBJmUq2IegLAjyuK2yx6JSIP64hg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Food Basics",
@@ -21252,7 +21184,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-01T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNjg3LzEyYTk4ZjYwLWY5NzEtMTFmMS04MjQzLWFhMzJmZmQxYWU3Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek5qZzNMekV5WVRrNFpqWXdMV1k1TnpFdE1URm1NUzA0TWpRekxXRmhNekptWm1ReFlXVTNOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk1NjgwN319fV19&Signature=Pi-94iIogxeMHynFnGyCJf1J37ke6Av7kc2Ly~1Ml618z~9mDjwHlfg850xsq5OD9uJ8YigaAXnSSxvKaDREGVr7RxCa4JJAHjdWSMv-OT-NA772gFR6brxwxSDVPcslraBaeBFc3GtHelcYQ7cdOzWJmeO664TJ8U7g1EBWsjodPytXwE5OQv-F~exLStOVITfI~vlu4Jiu1P1Ju~6I-Z-73ZoKjhHvIAyvvJF3uqiUJsV4SJsOlsrkaSWIki0w2Ajq~FPnwUHlsO~O8d75z4FHHCb3DFcohvqZ7YZbscVKjZwIa20V9DfoTDOthedGghgwkjyqwpxnB~sYu8~Pjw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjkzNjg3LzEyYTk4ZjYwLWY5NzEtMTFmMS04MjQzLWFhMzJmZmQxYWU3Ny94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmprek5qZzNMekV5WVRrNFpqWXdMV1k1TnpFdE1URm1NUzA0TWpRekxXRmhNekptWm1ReFlXVTNOeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjQ4OH19fV19&Signature=GG3hgeujF9nrJ1YCrZi2fp3PZAp75L3k9GgKPqVAjUBCQAJxnSX64aGFyTPCCcpQYoZY088CiWFRqejOgA3yL2Mx1XuCOVVrr0U~Q34i-yQqE8z-98dwFcTMLOxI9yh8lPfXtTXOcP3RJYY0vPiJPqBJW7qtkWsFw3VVvPI6VNa5x3~fALBw7elRdkpA49sprVPWptAn-olqyRIGE3LwRFxJMav8DW4~u5wKSM2Kq7JOE0Zh92z9StLGDPPC3Vys~tyRpOewndI~aG4kA6Ixpf4pIrLaRjPfMH9urLcqZTop6CsaoTCKbZoHQLmtpY-MVjQy6KS3UZKoMyPluWQSzg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Metro",
@@ -21263,7 +21195,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2027-01-02T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444265645/1797659502/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/444269287/1797659543/extra_large.jpg"
         },
         {
           "merchant": "No Frills",
@@ -21285,7 +21217,7 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-25T05:00:00+00:00",
           "valid_to": "2026-12-31T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQzL2U5NmE3Y2U4LWY1MjEtMTFmMS05MDQ5LWM2ZmU2N2UyN2I3My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXpMMlU1Tm1FM1kyVTRMV1kxTWpFdE1URm1NUzA1TURRNUxXTTJabVUyTjJVeU4ySTNNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODg5MjgxNH19fV19&Signature=nVqS1GoNyoxdwZQaKPAf802J2~Pg1ZQKx6dbGofRoAiaZD2OC~L4JxQz0WVlfVSNxq2Xp1B~kxafKKWzRIgbxtIulGzD~EVeOTd-n5tEU~SnrBu8nJoQOMqFfXqOeFR15zkMFhDE3kCO0P67a1S0GdNu-WPzOtFKl72OuUa7xpe2flIHb3NSbX2Sk9-q5rMUFXl0Dl5h4KE5e18ksN9EYi9mNt88PQdPrFwnW96YqnaWucELAP32Y3bYboJgM~wYa4vq-NHE-673nYGJxCxxCbIRHpXT0s9~iQO2oDGdcRf97wdTsB06iJcY9p3bJzInfkcKwT~tvgM4G5eZ4KbW1A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjY3NTQzL2U5NmE3Y2U4LWY1MjEtMTFmMS05MDQ5LWM2ZmU2N2UyN2I3My94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpZM05UUXpMMlU1Tm1FM1kyVTRMV1kxTWpFdE1URm1NUzA1TURRNUxXTTJabVUyTjJVeU4ySTNNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjMyNn19fV19&Signature=FynuIZpy9xK32tV7yjB4wTIkm6vUGjPx8LwaH7aSVuy9XNmXpQL5fhgj~gwlH6Jz9qoPko~d7DWUxzvlguTYREpwcDe86KAjWzonpb1bfuOanj9xgYmxOGJiVOCXteuIKbMCBaoGzAzcqoodfIbKdoNfRDsoW2JtCOZI6g~UTJH9S-Fneb4tEFvIqrg64b2gXLtMSv4UERlyQRhTNTPCXPGP-qfoy8yreikksMcEMwE-T9G1uztS0B0YdPEX5D4PzSsaXvGvenmgjkgoUFzKXxIMIqrCXtjyaNjMB~cH5cSuuvQxUscjvSnwjGHP6jSASBTkMSnXWZl-DbxiafwWnw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Your Independent Grocer",
@@ -21296,7 +21228,7 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/444250029/1797635985/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA3MjA1Lzk0YzgzZTNlLWZiMjgtMTFmMS04MmExLThlNzk4MTJiYzJlMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBM01qQTFMemswWXpnelpUTmxMV1ppTWpndE1URm1NUzA0TW1FeExUaGxOems0TVRKaVl6SmxNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5OTA2MjQwNH19fV19&Signature=TFUlgOxoS1RRPtfzE5HN6tyWHMPT5gKXxR9ChmclJdHxqvZNIDm5Z8yyv5Yqo7zbg1l9DBekZ9UJ~EAaqZEHrK6yA7RZ9WYNYPeJDnwglBubxboInstqXI8zVp51RHrLPNHjzU~nzQebVO1npBz7I7VH6f47KcGE3cGnjKQfbUMFa7hzz5FgOW-2sySPDv6bsm4kBUt2C8oZDBfhlmNWvYGivcsgGH9-ySTLrbC0EU1xf21EPwYimLngeTgFQjMc0xkBZ9IrSkMfyV5FA9uXr8ctY7sBKINgA7DPntVzfS3UMvbTMLCdMBGPwsX2rcULoaT6xJzWSGr-U6YBin5KNA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
         },
         {
           "merchant": "Real Canadian Superstore",
@@ -21307,25 +21239,10 @@
           "sale_story": null,
           "valid_from": "2026-12-26T05:00:00+00:00",
           "valid_to": "2026-12-30T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzA2NzQ5LzdlOWQ2ZTZjLWZiMWYtMTFmMS05NTYyLTZhNWU0NzBjZjU0Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpBMk56UTVMemRsT1dRMlpUWmpMV1ppTVdZdE1URm1NUzA1TlRZeUxUWmhOV1UwTnpCalpqVTBOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2NzgwMX19fV19&Signature=nnCru0rMxQx~UH1aeUQYx8FWnckXrjAKTUzWTJDdSDAIbKxND-rtOSsLEqHIL2gwlVchjXEVGp3PHabpvCNQyeDALF-1cJbIVdasRiGVPJRmTqnRzYrp8D4V~GY6GeUtE89qnKQPH7Y48ndVQKFSiZd38LknwmTtlAjbn4Q6H-O8wgo~taa1JC0UVpChgmA~jm-7WbqoUJ3oL6WfSmhrUKIWAIQDkSrI4cmVjyOCo3k1l3HLiEtC0K3xlTApH96urkV4NW9UZpDwzrdlnoFV-RsMXfPN55nWi~nfub~0ib5OI~T5YM04HoTov0sD9ELqso2-jOOddA94DXr~bCYtsA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
-        },
-        {
-          "merchant": "Costco",
-          "name": "Mary's Organic Original Crackers, 566 g",
-          "price": 8.99,
-          "pre_price_text": "Online Price",
-          "post_price_text": null,
-          "sale_story": "Online Price",
-          "valid_from": "2026-12-21T05:00:00+00:00",
-          "valid_to": "2026-12-28T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NzEyNDc3LzI1Yjc1MzE0LWZkNjEtMTFmMS04MjYxLTE2NGZkMDU5NTdjNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTnpFeU5EYzNMekkxWWpjMU16RTBMV1prTmpFdE1URm1NUzA0TWpZeExURTJOR1prTURVNU5UZGpOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5ODk2OTIxMX19fV19&Signature=BR0BnPTPuP9Ce0WM2iPhQtQh0pnkhRsJEE1hZ0ICownzs6k8-wQ7w5A6w17Xf7VEwn~qgHjwxep-sBB3zSp3eQi6DKf~MkQsJb0c6-1CfubtTtHemOcCHs-xKqZvTK6ADgzJ9~9JS2RHqpNDxn58rwNiyA-CdRY1Jqk9Op6JsLn7BcKS~KNG0jPEnbzo9o6pEHVCmbs~xzHU94c4JlCoUHHB~Pi3D6KfW8aSCu2Q5obu3P4FCyRed6fK6-8Ju6ifUgfKp2CrEcrTh2abkPIRhijGkEQexf-WAc7gJ8GTnOTYxgL-8TX2lU6lVwonCA39I8mC9bRrNWIVbXrxHB9xbQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/444241225/1797646268/extra_large.jpg"
         }
       ],
       "history": [
-        {
-          "date": "2026-09-28",
-          "best_price": 1.5
-        },
         {
           "date": "2026-09-29",
           "best_price": 1.5
@@ -21668,6 +21585,10 @@
         },
         {
           "date": "2026-12-27",
+          "best_price": 1.97
+        },
+        {
+          "date": "2026-12-28",
           "best_price": 1.97
         }
       ],
